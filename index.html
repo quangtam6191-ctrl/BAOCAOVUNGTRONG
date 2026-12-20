@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NAUF FOODS GIA LAI · Báo cáo Tiến độ & Hình ảnh 3 Vùng</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAA/1BMVEX+/v4HWjAMYTYraUjJ18/l6uc2dFRThGqwxLl0mISJqJZFeFymu69Le2Jmk3mZtKW4y8HZ4twCTiZ5oY1ni3Xd5uEbZEEAShwhXTqUrKG70cUjYj8wX0RDblWEnI2MsZvBzsfg5N8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABSZcRMAAAAQHRSTlP+/v778/b69/P29Pj2+PXy9fX+8/f0+/789+z9+/v18vL5AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAu11SsQAAAwxJREFUeNrVV4mOnDAMxXFObhjm2O2x7f//ZHNCmE0yC5UqNdIizYKN/fyebarqfz2U/Y01awXQ08Zj3X0DOOtgEKiNCSHnHFzQGhN9PeNAWnMAG8IJB/VqbgKA6bD9DNshQI7at+at5g8dBPyg/RQi77lJhIA46GAB917Z2BoSUAeJ61/LnL0+4zEHClzYHfg64MEMDP2gqdQcitCfycBXwp6DNHozDt7ZxoJyDdql480inyDoNQAri64lxqF/DjcXQv+sRlh10Bay9YKxxVqRagBqDSTxSq7z9mMkGH261QGp5OxfD0MJbZcieQKruffVD0dl4IUCMAyKcYJZGSvudHIINLIEv+WZoFeqbBzWV+tA1IWAGRV9pVgCl4BlgMI0DtVpCHn7mq9E03XDzcFghN/WbDaer0q+ahnv608ePGhLRqn0bjFfA7HvMwwDH+LEOWRpzPzb4poSeO5eWlYrO1IZjE8SWpOIenNOy7ZnsE9JfUrCQC1zEGCiLuQpiTbxXIBnK2KYRY6Oe/kgpOWEqT6hvALjJFQmhKSDKjCSx4olSRR4ctzQoK06qjdJFoLv37NLwlCK7qLiaSnmUoPdPZ6eC31m6FPXYaKozXQkLC3mITuVYLtpZXZNa0GkGeJk5aFnD5MSS4OQbPg0kMF5sO0dMx11lunlhjhKw0/H+UyoLeIl3yoco7BvrKuhvEteWbqWxDdtuJWWWLzph7BRkj03fJOIa/gfGfOrijYxePQbIqzzAdiLKA0mkygScKtENEfqG4S5p0qNndd2kZ+k4m48buSsG/0vwvvCdJH2cUZH64S5Sb9EOymbzA1Z2lInpa10/Chq/ezYmLjVvihqKa3zboa7XDs9zKaewB2WMYazuE4FqJ0PNGHIXgf1Xbwxt8Dc6YuFLMx2j7nwErKXAWeQL0bsr8e2zLk4cGnpb8boIMynTv16KURPObKlsp3hK2uh8Chs3ydWjPqK71/8tEJvtb6f7Ne2L3yf3NZarGmIY/vtIG5x7vxy/CuLyYvouD6iH05/p/6D8wfOdhTYd1acdwAAAABJRU5ErkJggg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<style>
+  :root{
+    --bg:#f2f6f7;--surface:#ffffff;--surface-2:#f6f9fa;--border:#dbe5e8;
+    --text:#102027;--muted:#52666f;
+    --teal:#0e7490;--teal-2:#0284c7;--teal-soft:#e0f2fe;
+    --green:#15803d;--green-soft:#dcfce7;
+    --amber:#b45309;--amber-soft:#fef3c7;
+    --blue:#0369a1;--blue-soft:#e0f2fe;
+    --danger:#b91c1c;--danger-soft:#fee2e2;
+    --shadow:0 1px 2px rgba(16,32,39,.04), 0 8px 24px rgba(16,32,39,.05);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Be Vietnam Pro',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none;}
+  button,input,select{font-family:inherit;}
+
+  .topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);}
+  .topbar-inner{max-width:1380px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+  .brand{display:flex;align-items:center;gap:13px;}
+  .brand-logo{height:46px;padding:4px 10px;border-radius:11px;background:#fff;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(16,32,39,.06);flex-shrink:0;}
+  .brand-logo img{height:100%;width:auto;display:block;object-fit:contain;}
+  .brand-divider{width:1px;height:36px;background:var(--border);flex-shrink:0;}
+  .brand-company{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:10.5px;font-weight:800;letter-spacing:.55px;color:#14532d;text-transform:uppercase;line-height:1.2;margin-bottom:2px;}
+  .brand h1{font-size:15.5px;font-weight:800;color:#0e7490;line-height:1.2;}
+  .brand-badge{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.2px;background:#e0f2fe;color:#0369a1;padding:1px 7px;border-radius:999px;vertical-align:middle;}
+  .brand p{font-size:11px;color:var(--muted);}
+  .hero-brand-row{display:flex;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap;}
+  .hero-logo-pill{background:#fff;border-radius:9px;padding:3px 9px;display:inline-flex;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.14);}
+  .hero-logo-pill img{height:24px;width:auto;display:block;}
+  .hero-company-lbl{font-size:11.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;opacity:.95;}
+
+  .toolbar{display:flex;align-items:center;gap:7px;flex-wrap:wrap;}
+  .status-pill{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:700;border:1px solid var(--border);background:var(--surface-2);}
+  .status-dot{width:8px;height:8px;border-radius:50%;background:#d97706;}
+  .status-dot.live{background:#16a34a;box-shadow:0 0 0 3px rgba(22,163,74,.22);}
+  .status-dot.loading{background:#0284c7;animation:pulse 1s infinite;}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+  .btn{display:inline-flex;align-items:center;gap:5px;padding:6.5px 12px;border-radius:10px;font-size:12px;font-weight:600;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;transition:.15s;white-space:nowrap;}
+  .btn:hover{background:var(--surface-2);border-color:#b8cbd1;}
+  .btn-primary{background:#0e7490;color:#fff;border-color:#0e7490;}
+  .btn-primary:hover{background:#0369a1;}
+  .btn-soft{background:#e0f2fe;color:#0369a1;border-color:#bae6fd;}
+  .btn-soft:hover{background:#bae6fd;}
+  .btn-ghost{background:transparent;border-color:transparent;color:var(--muted);}
+
+  .subbar{max-width:1380px;margin:0 auto;padding:0 20px 10px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+  .tabs{display:flex;gap:5px;overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;padding:7.5px 13px;border-radius:10px;border:1px solid transparent;background:transparent;color:var(--muted);font-size:12.5px;font-weight:600;cursor:pointer;transition:.15s;}
+  .tab:hover{background:var(--surface-2);color:var(--text);}
+  .tab.active{background:#0e7490;color:#fff;box-shadow:0 2px 8px rgba(14,116,144,.2);}
+  .tab .badge{font-size:10.5px;padding:1px 6.5px;border-radius:999px;font-weight:700;background:rgba(0,0,0,.07);}
+  .tab.active .badge{background:rgba(255,255,255,.22);}
+
+  .week-picker{display:inline-flex;align-items:center;gap:7px;background:var(--surface-2);border:1px solid var(--border);padding:4px 10px 4px 12px;border-radius:10px;font-size:12px;font-weight:700;color:#0e7490;}
+  .week-picker select{border:0;background:transparent;font-weight:700;font-size:12px;color:var(--text);outline:none;cursor:pointer;}
+
+  .container{max-width:1380px;margin:0 auto;padding:18px 20px 60px;}
+  .banner{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:12px 16px;border-radius:13px;margin-bottom:16px;background:#f0f9ff;border:1px solid #bae6fd;color:#0c4a6e;font-size:12.5px;}
+  .banner.live-ok{background:#f0fdf4;border-color:#bbf7d0;color:#14532d;}
+
+  .region-hero{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:20px 24px;border-radius:var(--radius);margin-bottom:16px;color:#fff;box-shadow:var(--shadow);}
+  .hero-overview{background:linear-gradient(125deg,#0e7490 0%,#0f766e 58%,#15803d 100%);}
+  .hero-ah{background:linear-gradient(125deg,#92400e 0%,#d97706 100%);}
+  .hero-at{background:linear-gradient(125deg,#14532d 0%,#15803d 100%);}
+  .hero-vu{background:linear-gradient(125deg,#075985 0%,#0284c7 100%);}
+  .region-hero h2{font-size:20px;font-weight:800;margin-bottom:4px;}
+  .region-hero p{font-size:12.5px;opacity:.93;max-width:740px;}
+  .hero-meta{display:flex;gap:8px;flex-wrap:wrap;}
+  .hero-chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.26);padding:6px 11px;border-radius:10px;font-size:11.5px;font-weight:600;}
+
+  .kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-bottom:16px;}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:17px 19px;box-shadow:var(--shadow);}
+  .kpi-card{display:flex;flex-direction:column;gap:5px;position:relative;overflow:hidden;}
+  .kpi-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3.5px;background:var(--accent,#0e7490);}
+  .kpi-label{font-size:11.5px;font-weight:600;color:var(--muted);}
+  .kpi-value{font-size:21px;font-weight:800;letter-spacing:-.4px;}
+  .kpi-sub{font-size:11px;color:var(--muted);}
+  .kpi-tag{display:inline-flex;align-items:center;gap:4px;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:999px;width:fit-content;}
+  .tag-green{background:var(--green-soft);color:#166534;}
+  .tag-red{background:var(--danger-soft);color:var(--danger);}
+  .tag-amber{background:var(--amber-soft);color:#92400e;}
+  .tag-blue{background:var(--blue-soft);color:#075985;}
+
+  .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-bottom:16px;}
+  .grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-bottom:16px;}
+  .section-gap{margin-bottom:16px;}
+  .card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:13px;}
+  .card-head h3{font-size:14.5px;font-weight:700;}
+  .card-head p{font-size:11.5px;color:var(--muted);margin-top:2px;}
+  .chart-box{position:relative;height:265px;width:100%;}
+  .chart-box.short{height:230px;}
+
+  .region-card{border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);padding:17px;box-shadow:var(--shadow);cursor:pointer;transition:.16s;display:flex;flex-direction:column;gap:11px;}
+  .region-card:hover{transform:translateY(-2px);border-color:#7dd3fc;box-shadow:0 10px 26px rgba(16,32,39,.09);}
+  .rc-top{display:flex;align-items:center;justify-content:space-between;gap:8px;}
+  .rc-title{display:flex;align-items:center;gap:10px;}
+  .rc-icon{width:38px;height:38px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:18px;}
+  .rc-title h4{font-size:14.5px;font-weight:800;}
+  .rc-title span{font-size:11px;color:var(--muted);}
+  .rc-pct{font-size:24px;font-weight:800;letter-spacing:-.5px;}
+  .progress{height:8px;background:#e4ecef;border-radius:999px;overflow:hidden;display:flex;}
+  .progress > span{height:100%;display:block;}
+  .rc-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-top:10px;border-top:1px solid var(--border);font-size:11px;}
+  .rc-stats strong{display:block;font-size:13px;}
+  .rc-stats span{color:var(--muted);}
+  .rc-link{font-size:11.5px;font-weight:700;color:#0e7490;}
+
+  .pipeline{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;}
+  .pipe-step{border:1px solid var(--border);border-radius:13px;padding:13px;background:var(--surface-2);}
+  .pipe-step .num{display:inline-block;font-size:10px;font-weight:800;padding:2px 8px;border-radius:999px;margin-bottom:7px;}
+  .pipe-step h4{font-size:13px;font-weight:700;margin-bottom:4px;}
+  .pipe-step p{font-size:11.5px;color:var(--muted);}
+  .pipe-step .metric{margin-top:8px;font-size:11.5px;font-weight:700;color:#0e7490;}
+
+  .task-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;}
+  .task-card{border:1px solid var(--border);border-radius:14px;overflow:hidden;background:var(--surface);display:flex;flex-direction:column;}
+  .task-card.overdue{border-color:#fca5a5;background:#fffafa;}
+  .tc-media{height:156px;background:linear-gradient(135deg,#ecf4f6,#e2ecef);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:#52666f;font-size:11.5px;text-align:center;padding:12px;position:relative;overflow:hidden;}
+  .tc-media img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;cursor:zoom-in;}
+  .tc-badge{position:absolute;top:8px;left:8px;z-index:2;}
+  .tc-body{padding:12px 13px;display:flex;flex-direction:column;gap:6px;flex:1;}
+  .tc-body h4{font-size:13px;font-weight:700;line-height:1.3;}
+  .tc-meta{font-size:11px;color:var(--muted);display:flex;justify-content:space-between;gap:6px;}
+  .tc-note{font-size:11px;color:#475569;margin-top:auto;padding-top:6px;border-top:1px dashed #e2ecef;}
+
+  .gantt-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;background:#fff;}
+  .gantt{min-width:860px;padding:12px 14px;}
+  .gantt-header,.gantt-row{display:grid;grid-template-columns:250px repeat(13,1fr);align-items:center;}
+  .gantt-header{border-bottom:1px solid var(--border);padding-bottom:8px;margin-bottom:6px;font-size:10.5px;font-weight:700;color:#475569;text-align:center;}
+  .gantt-header .lbl{text-align:left;padding-left:6px;}
+  .gantt-group{font-size:11px;font-weight:800;color:#0e7490;background:var(--surface-2);padding:5px 8px;border-radius:7px;margin:8px 0 4px;display:flex;justify-content:space-between;}
+  .gantt-row{padding:5px 0;border-bottom:1px dashed #eef3f5;font-size:11.5px;}
+  .gantt-row .lbl{padding:0 8px 0 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;}
+  .gantt-track{grid-column:2/15;position:relative;height:20px;background:repeating-linear-gradient(to right,transparent 0,transparent calc(100%/13 - 1px),#f1f5f7 calc(100%/13 - 1px),#f1f5f7 calc(100%/13));border-radius:5px;}
+  .gantt-bar{position:absolute;border-radius:4px;font-size:9.5px;font-weight:700;color:#fff;display:flex;align-items:center;padding:0 6px;white-space:nowrap;overflow:hidden;}
+  .gantt-bar.plan{background:#cbd5e1;height:7px;top:1px;}
+  .gantt-bar.done{background:#16a34a;height:9px;top:10px;}
+  .gantt-bar.wip{background:#0284c7;height:9px;top:10px;}
+  .gantt-bar.overdue{background:#dc2626;height:14px;top:3px;}
+  .gantt-today{position:absolute;top:0;bottom:0;width:2px;background:#dc2626;opacity:.7;z-index:2;}
+
+  .note-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+  .note-item{border:1px solid #fde68a;background:#fffbeb;border-radius:11px;padding:10px 12px;font-size:12px;}
+  .note-item .src{font-size:10.5px;font-weight:700;color:#92400e;margin-bottom:2px;}
+  .note-item strong{display:block;color:#78350f;margin-bottom:2px;}
+  .note-item span{color:#713f12;}
+
+  .table-controls{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:11px;align-items:center;}
+  .input,.select{padding:6.5px 10px;border-radius:9px;border:1px solid var(--border);background:var(--surface);font-size:12px;color:var(--text);outline:none;}
+  .input.search{min-width:210px;flex:1;}
+  .table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;}
+  table{width:100%;border-collapse:collapse;font-size:12px;min-width:680px;}
+  thead th{background:var(--surface-2);color:#334155;font-weight:700;text-align:left;padding:9px 11px;border-bottom:1px solid var(--border);white-space:nowrap;}
+  tbody td{padding:8.5px 11px;border-bottom:1px solid #eef3f5;vertical-align:top;}
+  tbody tr:last-child td{border-bottom:0;}
+  tbody tr:hover{background:#f5f9fb;}
+
+  .chip{display:inline-flex;align-items:center;padding:2px 7.5px;border-radius:999px;font-size:10.5px;font-weight:700;white-space:nowrap;}
+  .chip-done{background:var(--green-soft);color:#166534;}
+  .chip-wip{background:var(--blue-soft);color:#075985;}
+  .chip-todo{background:#eef2f4;color:#475569;}
+  .chip-overdue{background:var(--danger-soft);color:#b91c1c;}
+  .chip-site-at{background:#e6f6ec;color:#166534;}
+  .chip-site-ah{background:#fef3c7;color:#92400e;}
+  .chip-site-vu{background:#e0f2fe;color:#075985;}
+  .chip-site-hcm{background:#ede9fe;color:#5b21b6;}
+
+  .modal-backdrop{position:fixed;inset:0;background:rgba(12,24,30,.58);z-index:100;display:none;align-items:center;justify-content:center;padding:16px;}
+  .modal-backdrop.open{display:flex;}
+  .modal{background:#fff;border-radius:18px;max-width:700px;width:100%;max-height:92vh;overflow-y:auto;padding:24px;box-shadow:0 24px 64px rgba(0,0,0,.25);}
+  .modal h3{font-size:17px;font-weight:800;color:#0e7490;margin-bottom:6px;}
+  .modal p,.modal li{font-size:12.5px;color:#334155;}
+  .modal ol{padding-left:20px;display:flex;flex-direction:column;gap:7px;margin:10px 0;}
+  .code-box{background:#0b1e24;color:#bae6fd;border-radius:10px;padding:10px 12px;font-size:11.5px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;overflow-x:auto;margin:8px 0;white-space:pre;}
+  .form-row{display:flex;flex-direction:column;gap:4px;margin:10px 0;}
+  .form-row label{font-size:11.5px;font-weight:700;color:#334155;}
+  .toggle-label{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;cursor:pointer;}
+  .lightbox img{max-width:100%;max-height:80vh;border-radius:12px;display:block;margin:0 auto;}
+
+  .footer{text-align:center;font-size:11.5px;color:var(--muted);padding-top:18px;border-top:1px solid var(--border);margin-top:26px;}
+  .toast{position:fixed;bottom:20px;right:20px;background:#0e7490;color:#fff;padding:10px 16px;border-radius:10px;font-size:12.5px;font-weight:600;box-shadow:0 10px 24px rgba(0,0,0,.22);display:none;z-index:120;}
+  .hidden{display:none!important;}
+
+  @media (max-width:1100px){
+    .kpi-grid,.task-cards{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .grid-2,.note-list{grid-template-columns:1fr;}
+    .pipeline{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:720px){
+    .kpi-grid,.grid-3,.task-cards,.pipeline{grid-template-columns:1fr;}
+    .topbar-inner,.subbar{padding-left:14px;padding-right:14px;}
+    .container{padding:13px 13px 46px;}
+    .brand-logo{height:40px;padding:3px 8px;}
+    .brand-divider{display:none;}
+  }
+  @media print{
+    .topbar .toolbar,.week-picker,#modeBanner,.btn,.table-controls,.footer{display:none!important;}
+    .topbar{position:static;border-bottom:2px solid #0e7490;}
+    body{background:#fff;}
+    .card,.region-card,.task-card{box-shadow:none;break-inside:avoid;border-color:#cbd5e1;}
+    .region-hero,.brand-logo,.hero-logo-pill{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-logo" title="NAUF FOODS GIA LAI">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASgAAACACAMAAACP4QQcAAAAwFBMVEX///////79//7//v/+/v/+/v7+/v3+/f39/v39/f79/f39/fz8/f34/vn8/Pz6+/vy9/Pm8Ona5t7P2tO90cO3xLupwbKitKigraSOspuDpYt7m4VNljZojXdJkDdWgGdOdV0+gUUzb04oaUUoZEEZYjkSYzcRYTYOYzcNYTYNYDYNYDMcXDcSXDMPXzUPWTEMXzUMXDMJYjYLYDUIYDYKXzYKXzUKXzMJXzUGXzYKXjYKXjMHXjUGXTIHWzIHVS2hJiVOAAAqeUlEQVR42u1dB5ujRrZl5GZXT1YrooAYDCZTZBFF/P//6t1boG61Qo+8M7Ne77o+d49bIh5uODdUwTB/j7/HX2Wwf0PwxBiN/8bgCVkaz+D3/G/F+PzAkyn+sxJ3zORvmflUlBhmuZXU7vBfcEO/Msx6/aOFiqWSxMxWW1HRPSMS/vIwgZ2dbaXdDz3mC0Vpsd4Isqq7EUnJXx4odEdr4etv2x9t8JZbUVZU0y8dw09qyxf/ygacOu3V4etvX7/+OKBYwGkB+qYZUWgZpmmS+pQawV8VKJalTuiVO0hfcfwooEYsQq9oQXu0iG/bhJC0LkKj+ysCNRr3hvZ1zYtff/vtRwL1AtLEK15k6NaxSEmaZiUClZp/QRs1piZksdwcxK8I0284vnI/xOvBMTaK6+leFWdpWqR0FKdTav7V6AFqBjNeUZAoRF8HoFbMP77/6FNmLmhBE4VFUmRhmrwBVRgO/1eK9li03qut8LUXpQEj/Ofrghl99+FnzFIKdNLUSZ0OI8uyNAGJssy/EjNn0XgLFKQBo9/O40dYkDGzlD1yauq6qsIwzdKsKmBkRZJklr75S4UwyJh6430hTTh+gGIgTlHZNlVWVVVcFKVpFHVdgKEiJIvVNTO9sgL/uTAtKWOimvb17d8esDXzvYmQL8yr5JpN3QBMIEltbYV1bKdlWBaggK2y+ngGtidcTwTkExaoDGzL/nts3BfwR18vZGlAqUfrN/EVN/i+LAEjuLoDqkZxykKrU1XfICmKVNF28uI/WYQu9WK8+3oGiqIj8EiiBrniv/sEE2arlWFeIEpNRUhlSqIGrDwrwESlaSe9XgL1DzACwkGg47D+zHpNGO5w6Dc9rH6+4xwxr/zXd6C+CtyKE6gxp/+J330JLLNSoqSuiqqs47w1O3d3cMO0zEJq0a0rYj5lNq5nhr4XhKErLz85+4zZa7pu1LHpKeuf7g9Y5vXwBtLXA7dcIExvKvgb/wPOIHp+nVL7lDu+Li73QZOXZRyDaa/r8opvThlOPabEsgwjtjrpU2q2UwGo2Db1fwNQDMOffZ3IrxiGE99pFAxx+b1sc8KsFbM4EqBNeWEHKs/wrn6COM+J8xqGpXMfbhIkSrWqssh9w2pal3+MAEiUbpdJXNSG+rOB+sIy2zNM2yVyhHe3R8f2B9hZ0TXyDIGKnVbhmL2re41tO44TAk5lqyw+OL0eqOpo+z5JfU/lHkIAQLnHIgGa76nf75q/SZ+kXu0OANNKeKeZA9l8/X7FWyk+WO3MSkujAxXZqU4eh4CSkxVgo8h1kgWBSmuIcQix7bBswUyNHwNl2VlYVz8dKDBQAqUCIvcFE0UfUfqKYd73OpMxc9CtusyykhjImLaaf8wT348x0gOrRbTdx3MgUElCkIsSm5i6K36ieq5NwrCo9Z8N1GhQPBSn9RVMOLgv7Hc/irnclWnbNi0x5RXYq66BQKYMnTAEZcxOpXIlMRNmo8WnMqmRt/um6XUQGrw8BKoKnSY1fzJQI2YhIl3iX5Fy3sGJ+ed3cyh2rVpWDEA1FdzNUg7Mtq1PaegQACotTkgO2GugwlNa1kCxYhLmZQRmavoZUNVPt1GDJd+9Mgv+PbZ707vtDwi6pgyvG7njVLnjgmMQAwtCvrpOcipQla9r3NVJECi/IEMiJs5zC83U6AFQYOvCPP7JEgVUEwVq9yuzEG7FSVozT8Yu7KcxmeQ5je07ficAE9Hs0wlVr0C1y8rC9qTpDbQAVGwCI4VIMAzB7B89aXTvDNSY90BpP5UejBkOxOjwyizFK2GCAUHBcweZDlc4Ze9iuFQ6pwH98CCi47RTfULuVGMeGASqqfXNtSj0QJGwT1ohULkXHB7xKIv4YXV0tJ/Mo4CTC8t78iRuniqlsx+v7harKbNWzaKqKwuIAWB2KusyTTAYLos4LpF5X0f+CJRZ+D1QcRY6kWNG2j02RYECmWtSBIr9iRbqVfz6dX0HJ3G7eAon1BrMr0uyLAqbJTUw11tsNeJ7lY8yIXhpC9KUACsoi/qUVBbalmvzg0A5qR+SFGx9lYa+74DrA2IxuQsUCFwVI1A/z0ZNmZWIBpv//YPeiQduwTxjngDJMScqruufmjYINFnkGFpr+WCZedd3vaj7fQHMQG9A2cBAAX2qT6eTbXj89Q49UFXp+3aWWqWVA0F3PMcJpNebLSlQNiL1c1UP3MtXMFDcJUjCjls+kTAbxGkjqZ6n+6cT3JdpBJ6GDuDqgoXO8rwogAci+objFE1No+MajJXRieN7x91oZekTvywMPdBj33GI0/je4eaqBqDyqvIeqd6IhfHyA0zU+mzIf/9d4jfrxdOZWKxlilpEIGLL67JIjhDi5k2nAiX7eMUSEEwT3RanGa7nFJg1zzBXnhidtLhzewgUSfwyTOPuIHmFbyYAKjH07fUzwDSL6dh5lXu3EsVOZxefTMbstXWdjGFMpvcEcUy/Gw87gW6Jhy+YO/jtNz1whWV/gPl8NptOZzDYz3HaKoHuRcCP4gIzTU1u563petLy4yVLQdU4SJbkzgHRwlR5hfWq2O/uR3EIVFiHSZo7Hb92Q9NMy+SUptGNmToD1RTelY1iB7cyfV0sF4vpU2nlT8ZCWENM/LtheJ62+YN+4MtBa9OmreKqslGZgBPFRdm2USevmdnFpnLgVZ30D2ajN02C+ScACsx5YQby/UCSGvOcxH7qtDyz04zSMsPiGFuYMr5l5mmWxccPQLEsnv91vT2IsqzAAE+zW2NjzmWNYI2D47j1bbvffPhuvaZpwzGz2kHEqnVdZXgSt9lstpsPY/0JTiPB9Yo6PSVJXhEsPKUlBKcFcMkjZgjOlwTWQfZ0w4DHIEWkOdUFkqgizw0nEBePAhMAqvAdVD2w9WKXEquEkKc2AuGj6adAYXUwvQQKwZ9zgqLDaNvO8wL8T5V2C+ZtG3DGiqaqqqZpyvXjmjArWVNUOni8E/gABErVq7p1TEPT4Lja+1B198CwoweMnhECMMttScq2LId6ZhlBINsUTRJ9qKrIoJ5gizaaboYllqjqJrPyTrsxZpchjJ34gPsRJIpZKD6BILpyYt/Tdx+88RQTd1leFclH1VvuZK2Fp2IYx9OprY+NE8WOrivbf5xPiazFsS1wLrl6VQJCAVKO1tEyDCxh02f5y5jB6q0dh3ljGJZtGKYJX5uG6ZgAG8eM7wLFTpmDWzVN24IU2dapjtOCskjQqKYEBUPjM70ACnO9IjzXKKrrpixK0unoHscPnbFqp36aUaBYhlN1uymK0AekgHa9XAGVA1CnS3qw4BUXnLBjWZ6ZQnANPASiAaKbgSaejSICZQKp9ylQ7DVQ6ulomSaxTvxZN1YKRGFxXEDU6iNUxASMTNMPQcaURwkzOIvrN0UGInVMkmMcJ4VFwN6ekriqwao3dSfO384udpGGpDwAp9ieTnHYRprEfUo7NnpaZmlcpBHfMzHdCUkIXtVGM8VeBcUVMI7oHaip5EZlmZmAK4nrIrbt4ykpQqNubR09zajfE4ACN0H87K5ExTYJi9wuhzw0C5Jh1W0JIuWDHNlHyzJ0bO8ySVu00gM/wSJzPLYWaXJgmYqiepVu2mlyajKSg5WCEbrC275Ch+Uo3jWbPIqPdafLAjdivgEUuIYMdLrsKxtiABarzPIiIR/M1BmourkAihE9o2yKo50SAxxiBkpCSO6bzQluLoAQ/OUsUSAdxLoPFEhbkkV2ck7Yz+UgBrPhO2kKKnekeglA2RZQ4o5/GPiAI2tOVRR1ymG9XK62kloaEJMUWYwVzqoK00bfnbfmjfbA/CIFXt5EHdhUjI4+9dQIlGGGMah1hKrHMgu5MwwQqTjLHX3/rtUUqKhKTxdAgaq6TtvWdlq1nYEG3WqbEPSkyOAYRO/7AyhQQMDKtLgLlE9IQXxrAAoCVsUgYFxMA2tDlkVxsmzACeyVyt3XPBDD8tQ0x9zzpHOCgZMjiODSosepKKNjrvZUecLs0Nit1AZYUaDs6R7Tl29JlG74seOY1dD2sFbAHBASg9mKlPdGhT5xl6d1E1wY86kcmXoUuIok7Dbg/7fgACPdL0JCstTsnRwCZYQFemH9LlBOmPnmGagZkpQQTu+3Qe8NVU09D/0ua+5rBWGDfrKV0N+yowk2wgCrsusyq2jRvIYApO1jswk8YG052nm6F8jbvlIxHX8jNNpoJiHH0DcjfjjnzrNbQsIssYxKeauJUomqijAs0etNz/fJe56niJvl+xE5yXWOYBWy0PAPb0ChmX8MVAx6mZ5VT/SsEmSMdAJ3M9aPNA+YQUjswPt99UaXJthM1x6RKKBUFXFZozWZYLptqYGxE3RXwXzzZPxtkozFhTD1gZkZA1BIR1xCwGOkhEDg8/JB9fLIp+5wsFFjdqWohwGlCYQoVHnEgFh1Db4wkl8H1TNSAIqc9DteT4HIDIJtwzp7PRmAKo8kPe6ep+RrNYfoLm+87QVffJlDKJeC6yvKogArDDzUUTf9BrKA9QVU0xnKoyjx6xHzSVKkj/VCBCrgz2ddyCYxSQEim/veuQ9pAMpxwg8589F29SE3NgKmPpdNPU1NIE7UJiFQFkhUkp7U68ColygcBqFAjZi54ltpmpS2tfvnHMDHMaEPAX9GDwTKs4FDNVjrvjA1LPKdyKqzITFZl3lDdWTCHPZAdQ+vQ8Z4KaNF/ywt2AMFXL/yz0AhOVYiCPnyMKscE8wnzQggUH6Uk6b2ryvF42u2D2wMuALePT5gBMpOz0Ddqh74w/ANKHhMSlCmWZIQ+9neQJZdKv4xaRrH3dy2rOhwITlIUwJcIa3sVuwL6hyz3pwvHZHSVc8VV59KlF9nKcntN6AoC22SugJXaNpokQegdJSoKvkI1G2ilR0vlM4uqtwOqTohUEdgfiWp73s9xwbeZp2BWipRngFQ9tNAjZEQ1ac8D+71NPGeecyztMak3Ck2LH2LcjOfX1ol2omge526/QwoJyVhGNvveT3Y/eAemyrJQt8xkJmx76oXU6DG18+UncxQR2bTCUYYcmBkwDDs+ADXgJw5AZ9XhuUDoGIQX8saVG8JIhZmdWk7TwIFwbDc5m2dW97hZg8WI0CjyOACKFBm2innMhP7MeYNIJ7R+AfqN6SC8zC0oksu90UMDDMpbGK3TiCcgYopUM41UJPrQ79IOgDlVHYu9MZchzgQrGn9QPXiNMmPyRtQgZNlxfNATYEQOTUAZd9vnVhInhkiSiWN6Y+B2GPBXuOpA2fTDp9IVIFAGS3/4fplVyfN8dg0laNhFg+A8uIIHFTraJdtoP3pXpfrzXa722649fIVsxcWpi1CBIpFoOAywaDe2ih2AKrMjycaFCNQnp2GKbEc/jmggHnpdtvkZaTcY1n4LNoYY9AKjHpRp6h845ebrRayYZ3yKOAfA1WHYBQoPRi9mylOCe2qBrbb+J68YqYAlAlAQXBhXmYP8FbWvKSoiqqbNCeiyCKvdGmRhZXvnCUqOWGJ9Vai0HHkDn5llW8S5dkZhI6Y439S9STPqprk+GD2yhgzJHZyxPJmBU+v7JQ7yTlwkErZQCimbh5lOP2qqqvCjvhrI6ibZZ3GtmnoYCTntApjFzUNit8p2nwraV3X1JZhHY+JZfpeEHltUje26diGQGfCbTQLXE9YNfeBImmRZmijBokKQvgoNvTnVA/9ZGXBA02ihy3VB9evsdU+qcH7nUgr3j2O2Bmmb+R3Gw8pMy/rqkqugBoxI9gvDJ0YIq2YPqu9bpP4VJfRpepxsubqugnX2TZp2RIfEyPHssDciF3qwnAOm2D95r6NirERNzdNCtQYJSrMYHPzSaBmwDaT46luc/1B2wTLzCUP4le7ONGRpmBMZtdbvcClAPVrAk+806eCsZ4PdwkS1fI3ZefAtpy0LMu2DfbMBGIw+1hHUXRhzA9apxu2ia2QcVJiXGxYPvxHLB9ErDQGoHQIJOLCvg9UDnIKhO1d9SIICjDJxT8J1MY9xskpb2+Ofim3re3YddIjVUfK8p7yCa4DBjtWuVuSgTeRI1CVdQXUaMysNXgOQEDqpug0jtlrVtsUvvnGzDHC8soabIwNYtd2nQce1u/aEqQKAu2CpOYbUAnYdueR17MAqAsbFdXHFASyehaovW7gPbTKw2bdKUTaZhgmGB+AsczQnN2QfBQN3y9JiqHz3SpM0+RVdWOj+ivAjDIa9FZ53bmgPaXhvxNOYFZtfaoiB0JqrCrwMA6iKMugjA7IWErOQFkO0IUwvgsUgJpWJRLOQfWcvDhBnKk/BRQ69sgCxXc65bZs+z7AkJAEdJyQFEx65d7OdIGAR/DTpm6LcneDeF+uqoo7xhzCtqnoGXaK2cHW8sVDh3bGiKN+lgh6dtNpwS86RqAJq/en8IqNWZg1Lq2z1zOiEu3d3ewBWA8I7S6BcnKwI88ac8TAb+o67+RfHxZJRzjtJSuSlKbR4zgLlNvuJowMrVNd2608Ze40aWTvQF03T6EHojjlju+pepjnWZ4NEgX4G4ZTntrWw6rZkECYDPVFw69IXNpvEpVmYV9cuA6K16phIlBDrNcDFWXlUX8aKCnwG2BJgfTlcTUZOULcYMolKWqb3DTcD0Zf9iwIC4/65trYzz4DagQQa27kRFVZRw4BfltncVubVKIm4JUjMy5PFYRIq6vIWApAaW3rzMw3WtWWoePbNzOW+gwreQeqD2GisI6fBAqLdL7Znk5FIH2uooLuRz4BylaDg0pjAIO9zZO6TpUXGDnfkaiqae8DhTK11wzPi8uqiH3Tx7lsdd7no/pbTLPav+PHJeBgvmlb8RmoEMJJcIPGdaV+wgitRSfyXkhUALKHDmF368PvA0X8smlOnfRZ7g1Ntedjl3hJRxjc8qUZy2lwoWXa3PgFCtQpqm/pwdlSioHuFWFeFGEIGoLzIXrVAwxLwyrAX+Xqx8L+CBNaWDchOpUoYPmaA0TKSkkn3CYa2qTEpmTDv4j1nBhYvfkUUBiC2yY87BqBGn3WJsNpYA7BllOcQApvPB8lcUZagm7u7hjz5uSXVUmBernzHOTAyMsMi67wK0Mvj8wcIORNwKkowdssPuw4ZTgdbtwyw37ZDmAxmkNMB1x4JzOTj+XnnWZhSyBxEKjpO1DA8Z+eqyohUFXRyWPm5dNszMFNG0LQUMW+kxCgneMb6fSMJKntGwvWS1RZPVA9mqlRoyYL6WPo59z6CBRsedBJW6dFDECx4w9SKLV12zpA0j1hEHrTNB10CvqHxANWXHQbj4ut22+q54HqHSHWexoox6vyKG3l12/FOnIXQxxAp3U4J7+7Q7xEBCo5tfLHGR5Df1RZDKo3usvn3Dz0w7JMSto0W9BK8QvL8L7V1GmeWh/SLnDmnVtCVOT4juMKZ5tlOFXbNmErvZzXZRoBCkt4gASAKlLHeANK9pwwP9XE2z3ZEyNilzjwROUbUxFR+UzbgbgYgQIFu4n5wJoTAxMyyXUWF02yScqiSI7Rw6ldommAaoMwxXHsFEkf6wHZ9YwwTcM6xXkjc9odSttMtyqQAcuOwwpTWX290dU9v2qOpq4LiNOkb6day90RTXmZFZV5YcxNiMrK1H1u2jDcnH9smriIlNU3WiZnzCEwfTC2WUriIk0bd/dxDzAFxMKUUHKd2qJA+eAIkvS+6sGFvCzk1sBpSDgPhBSnHijQSdczLZIntaldYPx60H3LcZwqSyuvB2qKm3p+2FZG6HvyucS/OijRsUGTgcVc851wBrZd1GXiPidRmI5ymhyCaI37BlCofJ7u+2GGPUHom64SLsCNjWPb1Ll17clnNM0CDjGxH1WraUJZN6thZYC6eQuKJRPQT+rGIp20WeJHizWvQDxoBYaTAYBmD9QXlpFcv3Iq4rfgxXUZYx1B0rrWSsPAs+sSYgrbf88egEDVVvqkMZ+iN3Mw2+Dx3952rermMSti0MAwOdnBR7s2Y7b+Ma3C0ND5m0lDWlmHaVg8BoqqjkHstO85KoacOXBd1QCcwrxty1ZTZEmSFdUNyqb0VY8AUEZvzCn/1kzTz+y4xq4EL9B1L+oKKw6NTlG7UxHllXWRZiEl7OyT54DC1IADBw/JE8vOTMDzmUmdZI5D0tMpJdhAPboESrfBLxLiXHWxIlD1CcxuaHb8p+EURK6GBTgRu2fmDJhzsbRsp2qaxNL1vGk7JzDNtrE7ie/CJo1NIxDe7IiuW3Wb1HVZpASbLvzI8zzDVzmlMwkYjcHrUWZu0smD5nPZgxEzA5fgFEXayotvKSvLvEqdBdQc1/TBzJSh7S7YFM0qh3bZnFrhNoSxE+yiNYPPgFrIkVHUqZ0WJDcG1esnSrR5HKdhZRoGSYH75I0FdGHrkZgUhNKRl/76xKAoCXZa+KRp2zwnpumBg16PgJz6xyK7oAcOBDux8yxQlB8ZeZyUubp+mX6TyK8V3yE4c7gE7xaS6KPZFjyjysLmaBxuS+oGxGQAlMN/9tRwBm7b2jYJm/Zso7CvsKNdZDYEcn6aRqBfXSeuIAoHklqU9lv49YJIlSBIxDbARgBRsIhlBRBMz2VDj4AvGhcSBc7bpinPJ6swEPRXOLPF3DPTbztJ3jVbcHp1URZZlh9b5TIAlQIrreIqNm5sFNyThXRb1z/zxhMgRyTH9bqMuACvNzqnFyQtwDSdiRMjIZgLOu3wykzWipGH6dHSpffHPuUVUuXkGDlWWFsWiTr1sGCmY7nC3kMQK4oL5kMsC1sRdP1piYI4yAelrkPpGToxBTBKnPgCvDOvihprDe/p984Pq9zJr6uvWHLu8iNcqPEpUJh6D7ABSjes9kNxgZMUgza0pUltmaqw6psL2yPIWd7K8wsiuhJUvW39KorarjMVcU0nGsgdtmhavntAKor6DPvaVuo9CxQmBrqyTcBTPjNLB1NgFqadigysRlWAH5b7K6Fi43h5VVqOzl0vOLLa7vqx/cZJFrgRz8PPdvmhqrfaibKqKuD2BPoNO2wLW+6288voFefySLCtqsgibe7A3Tf9cfntkOVavF3Qs1OHMYUYm1kdGsHhKQnceWZa2mkKhg1n88eBsh06pEQL3EIFIqX8y/OWP5+6sVgsF6/fajJi3zZd9OL8o9Y+YZk9yDpQMcxOPHNQEYieRdeKyjCMbc79GRDN42Sf3AzkmwOxNKBgWfabM6Ymsz5KYSfXPU4XLQhvKo0HnVzNnBux02vYaFZ0gkc8t3MxMwxw4Od5HDFvrgVdp4uL5zZfyIZhVyXEx0WRZ2XtR7oibjheLWt0JED1Dt870+7lQePNiH12ESCWHY9f7uaVHv71DFIbURa5fu4qO+2nzcymE/ZBxwXEGkmT4kxr8GNh2kB0Eel651lYdYc4RV39F6/S/UILKTcdI+z0bt1XJdjTC+qXO8Q6AsczsSOAZE1TFwRzgF/+S2Hqe9Tp7+Wa2/L8AVzJerUYcry3Vk0zjKjAiDzEFmgM+H3ft+s6iYvjJyuK/DeMMdzcFDtGNF2PwtA3dFWVRZ7O92M/To3DBK0em8RKixRbkClQEBGQukgrsxP/q5fHx0TgXlbMrmtOp9MR6K9FwsDzdEXYLBjmZiG2vd4adgOhJwlDnKEfQnhRnorMCB6saPC8wfxmeMp+z+7f/RSXvBp0uhHiEgZNE9N40ne8oAt0BddW+qBOYM42SmXYJfi+0AmzPMwzQsq6tDCmGd9zQnRc+Afqw9npdbn5Q7smS/ebTT9mItDXP1SKy5Z3uvvs8mqoDZ7daZx4a5fEi5x+guVso5ht4UehXR3LMgpzB82zGQRBdzRyR8NA4MryrCSjtYy0yW2qeGFZVxYG6s89ssntA2Y/eeZPyOj4CVn8XqGaMGsZIsS4SKyKWKWKcyxVzeuwc8TBiV1NR2OmyzMAddwqRkBCxwKYYp+kSVzr4t1Wj/9jVjwuXQfj7fvFVhTFw8XMbgzT9vDZbvkeM+Aehz1OsX+7yfVBpKuH3ZGKFf+++xhURMAzvkdCE7oFRECLc3clHJ9D8VwfhgX1dri23mG3/LRqZftG0/qKyG+59Xq15ja8ICmu1zqgj6eT5WnIvy/EdoLBlqyVTXJsHcCyDTSRe5Si2Gh61wGrfYt0Nwo+h04V3rNgM0HxArcjyu49i6WD6nu6zL8HplpQw26HW463FMB2dJ2r7CdDmQ/nicLf27dnI2h4Tl3enCcOqdiYiPOYcVEdFkNnBzfAKxg9ENu1Goc4newjO19w4Ab1LiSRo3utwi+ZywZUOPKXNS/KCk4vRQ9Jd7kPlO6pkiwr0qrP7+7gkhVJ0iKcoNMfbC66riaLstlBhD9m+nmjLuz1u155fSp1xmxdTxEl9boWDNvjsqBwEbLbSbMhdavDzopralw/jfhV8uAiJCXoNIoUZc4A1JTZu5hOHWGpUIeL1HVt80iTMX+n7O7d5GjFg9iUjulFZaDsXnuTeY6qaEVkuVqtlq+9EKw3D1oTPf4fr6+v014u4ApVOBSzkr3hnvFqXXk9Yl63ituvRoJNbh3PvC62iudu+lkSIn7HrG8m5WLjg9HvLp2nVyudOHp95bV+fbRfmUNpSevRaHHQAzo7HiXK4ZkZBYqjZWmp+30Ju7jnnOnd5oJBmWcrOhVcksTDedGE8fqgGJ1nnspAp2Wg6btZHH/I+DIbaXHnWeAkBf2yzi64Q+1ppQS0kIq9MIHat/VsXZc2QqDqRXSvjUuTmHBWUdc39y9fo90ub24CZ8fSMsBSpfM5aQZqyJ0dTJoVA6C0hqoeb+LqhRQonDa/UALpWwkKFB8dVbsDCqWBJuz6Yy93shv4pm4Mk2Jn45fRW0UO110Ys+DqR7xydzFlKlGHFQpeP+NcBnh+mYxGE0bwVOwSAoOqwX3N2NGYmcoeXT4BQyVzSxeCkCoVP4FbAjNHlzi87QIJDsx8sljCWNDXJqBEoX12A3Go31YCPGJ2BhAidgiUHgBicFQDM2gvFCi4LU77bAlMCLeZ5UHR/fZUE8tqS8Owys6Dp9uL2nwralEQZHnnitw/+tCGvTB5IEdL8QErx/uIXDBB6oH6wKXaSb/2ExW22HdDJ2jobzPERF8ZWn7UvC9PCv2yWyB3Ij5D7bC4zjXvcVmOl6kM51DwgCwV1oMgah01OBNc4JO2S7CjhdIpc+Rwa83bI1C9Mce5EGAfeQCh5T/JjIHlkD3P0KO2qpywCsMoKkv0hIYi9lOGV4ISAHXSPU3er6Y3JGajBA+WQ6TdcIar6xQo2gncd3pOgOHT4j+qmdUnZUF++rI1AlX1QInBuZA92YiKFgTi61WFde8FoKVzCfTA5M9eL3CJofdOFKfKBHy/uPNCDkBwRmjMsZo5+2WvD0vJgbkHrxfo4usntIz23gCPSuvcgQguSfM4TX0nPtY4CZ3OG8aXCIET7LzOUyQwYSjlZ/+3FN3O5R7OhdENAdeyWPamRsJ1W+f4+iYpcDnaB7VSjjLy6jnWJmnpDBfOjXb/nM/RaAzzKib0IlSc9cte1XGxF2K+XvNYLhiAUg8ydtThGaluS2gzZrCtN8wSwzciTebMoRm6JSRHlxVZ3HxrBc61cjwWRZjnDqErh4UhsbO6rgwTuMywntlyKyqKpoIiqYpMGQFawQWv+NbDmh26dXd3WcsJBpHaat259UU6uX0uGmiC0BvzrddhmnkuGqbQe70Rhw+e19XN1WycVznr3cXapTVWupqxiBZdGejjXO60bV89DNwtVWT4lhojuRu61MDrLV6eIeic0uQNSFGI3VwY72JPRmwRYjedq4mbQYCWQEc3HE3D0KV1lnvFDQxdHD2gaWij3N0v8+l0/Ca7urRZcwdV7ye2/UIbOV2QOk7yho4i8JV6IHIb8CPDJyyzAzOw4sAS3cx63KieK3BrTtS7A519uVLRivPusOgnCw8FVJ9bb2W9n/MGsEtwUxwHdkx6QbV46b0e881Vl5Dieb5PYnwjxxkokCoIY+IjCU1dOaxvpXLNK26XO1dLc1+n+vSLFkB4lpLjAUstO+Vd0IBAuaqGxLZfXANJhdERHVRaXvc4gQ0KQJo7nON1nVLfw6Wrqha12nYACr3eTPKHZm9AWW0DF8i+PiwqgVa5rVWtC5Sh35gCNXkqFNxqLtaeaTMlHb6Py2L5JDmdjnkbqYrALd+bHheYwXI9I6876fHy22BCFEDkclYZOlgA/j3o+QXXV8V3pyjDak4IL405VZkfFsd5gTgF1F7DmuYdwyHR3SWuB2ElayKNYt232fmcpOpgMfjF2+TVtazC88LVUugWoiYung2ZOSUgLU6kHAbmLp04RqDiMLXCqMIpYAcey2QYDAZdpHuOHkjLz+L3xWp1fW9LbsNdB7cr+OyCJC1WlHvNrndbPqCDw+6DTULWhoDhqdkheQBbIIseX+7Drd40bblaPruuHj6CTrex4w8BAoGy/NAhhBwTuiJpbhEn6miPiK4D6arrtm2w93Xxx/K/7J3kyPhhwoS9yc7cldszA36UfZncpFkm3z7sJyk8CUiPZ1Kg4Beuf0PC+BgXGQBV1GUG8lUS+xinNinLpqlOjX54/TwfxE4mN7Mhp8Dnr7aCzy4tBJBgXHHtqtzxMLF2tTvb1/DGFx+Nxjd7jyeXqb4x+0ee9RynfTmOgeuTg4kCoLDzg9p2XGwzzehymvgeCuIDl+inXf8PvkaWpYYKexromgrUmjuoi9RklefXCgFgBPtrHO/NFv4PIrU4KJ5pmAgRqB7N9eLy904YYycLylRRJGVpG6Wn8CPmf3XQt+aJSuejUOGiPISuxQq/wgL1LivS5JTUqd201Jl/2xZOZt8z5tPZd48/cojpH4AKeYmotg0gdcwQKVC+CFUPFyCJ46o+EburFNqo9L8rUWe3itmprg0Nw8IXMdYhTruJizI1zDSPIl3GJP/sCeIBnGO32+/2dOA/u/5XP/YX48Mf+/OWV38Mh9oNx/ywxXDotz+GE+zeT0Z3uxyXR+43/oMLc6JCvXL4oti2a/OYWP3ABt1IV2WBe32qSNTT5M0fHdvt+9KY282/d6z/FaliXlf0hbHYLwhD17GTTdj2c1b/fmf6NSderNabLbYMbiHuWI4+MOHnxPM86DJN98cUv/31134Vpw+fT8/fn796+9/Z9Gabj3sPC0MNW0zfzz+9upK3rabTf43rsON7WfDJ6G8hussXEOrZBBdnno5f/gbkpw1sq6DegZ314Rj8wsAKV97Gv9m+uovRGTtsShs4cLN++4vK2EV757SfajZhsfUTDjad0mZRXGebajtuPHsL5qaUIuHB8biz/tTT4RR4qBE1ErPxf4zJ+3s8zDFD2MxhGWmxF/YLhnnZrZjFbsmMd4KAXeJrTHRuRGGN/zulm693LLOETVZ7+H68o9+xfdJv3+cIx3g07POgzRVr7LXAbosdvshwwXDwG896EPhlX3xa7gXhMGc4oEkbjlli18iGmQ9XMocvtyO6vcD9WQ90xmBllJdw1qq4l8QFMxI3zFLimKkk8fKBYfYSztTkhT3ctNT/uZNwbozIcNidIMgHURy6cZnDUGYeMyvpcMCQXJH3+xWz3ssy3Pb2IEvwMA7wGYd78jLdEzNth8Nuzggiw0gigCwqPMfM8UrENbOQpYO0w+33+/WfBdSEOSgKXBgDV88wX+Q9M5O2ANqamcob+hmis8XM9YzZyqvlATbd4rsKFGW7AqDWuJTlUNl4WciHfkE8BGq1QqBkfkS/FfvF4yQUCV58XcynjCBQqHugqGjhwUWBZoZpiQeEC46xgB8RvhEEPNSfBhTIvIQSJQnMHK/y/6TNBC9trigytjPsZIZ9PWBindlixwkF6pXh5I28hdsDHDlZWvdzErfSQtqcGzFkWQYMZUWiKVbpwLBgq+XNZM7wmgxPAR6RpFD4sIwHosZQiYJLmM828nzMzCWOpUDBkRQOl2DCE/1p3boH4QVz/cwBl1eQAQ55C5eGQB1ECQskMq398/ICQFnO+DegGEEDoDj4WSnn5VJVSRN7/FfSErFn5KGWI/ZTAQCgORUcPLPIa8uhBCqtl4tJL1E4d2iDjQZ4JSjbC1BRvBKQqj+TIgIaaG+YlQw2SVqAnVF4GVCZSpsRtontZURmJ8ogCfILxXMngVGXXl9BaWF/sF/ymvYQcDK33tD/nwJQgoBTccC+CGhYpL6PqgdK5g87KjvSACuHczNQA0U81pwqN8sICi9Jc1S9hYxvcJHRxP9JEsUyG7iEzZZ2A4o8WozRTqKr/4Lh5PYs2GGGXe5E+lLA/aj3euCDVmB719TrbSVxjQ00LP2O2a2Zf+KsO14QNtTriQJW5jd99QsMOzg38IT7FzzrkkcviUdb0GrgWsQqGVzLDtclmvenRe+3AcXcCHjIP5HGsOwDNsV+TrTYR8H6j+d3/wkkD/sxaPUdTC3l1eys/xc+xO/w52XKYovoeNr/sNN+hskY29ZeZsz55TmTKTMci75Sh36M0RWid353DGVZfaoSDjU+v0XmbdnvYVG4vv9v2jN92AmPirnY/+aJF39Mfv6OVn/O+H8jtz4VmClNKAAAAABJRU5ErkJggg==" alt="Logo NAUF FOODS GROUP - NAUF FOODS GIA LAI">
+      </div>
+      <div class="brand-divider"></div>
+      <div>
+        <div class="brand-company">NAUF FOODS GIA LAI <span class="brand-badge">KỸ THUẬT & HIỆN TRƯỜNG</span></div>
+        <h1>Báo cáo Tiến độ & Hình ảnh 3 Vùng</h1>
+        <p>Ân Hảo · An Toàn · Vườn ươm An Toàn — Không chứa số liệu chi phí</p>
+      </div>
+    </div>
+    <div class="toolbar">
+      <div class="status-pill"><span class="status-dot" id="syncDot"></span><span id="syncText">Snapshot 20/12/2026</span></div>
+      <button class="btn btn-soft" onclick="copyProgressBrief()">📋 Copy tóm tắt tiến độ</button>
+      <button class="btn" onclick="window.print()">🖨 In / PDF</button>
+      <button class="btn btn-primary" onclick="syncFromGoogleSheets(true)">↻ Đồng bộ</button>
+      <button class="btn" onclick="openSettings()">⚙ Sheet & GitHub</button>
+    </div>
+  </div>
+  <div class="subbar">
+    <nav class="tabs" id="mainTabs">
+      <button class="tab active" data-tab="overview">🧭 Tổng quan tiến độ</button>
+      <button class="tab" data-tab="VNL Ân Hảo">🌳 VNL Ân Hảo <span class="badge" id="badge-ah">4/6</span></button>
+      <button class="tab" data-tab="VNL An Toàn">⛰️ VNL An Toàn <span class="badge" id="badge-at">2/13</span></button>
+      <button class="tab" data-tab="Vườn ươm An Toàn">🌱 Vườn ươm AT <span class="badge" id="badge-vu">4/6</span></button>
+      <button class="tab" data-tab="gantt">📅 Biểu đồ Gantt</button>
+    </nav>
+    <div class="week-picker">
+      <span>🗓 Tuần nhật ký:</span>
+      <select id="weekSelect" onchange="onWeekChange(this.value)"></select>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="banner" id="modeBanner">
+    <div>
+      <strong id="bannerTitle">Đang hiển thị tiến độ cập nhật ngày 20/12/2026 (25 hạng mục · 28 nhật ký).</strong>
+      <span id="bannerBody"> Bản này hoàn toàn độc lập với báo cáo tài chính — chỉ đọc tab <code>DANH MỤC CÔNG VIỆC</code> và <code>NHẬT KÝ</code>.</span>
+    </div>
+    <a class="btn" id="openSheetBtn" target="_blank" rel="noopener">Mở Google Sheets ↗</a>
+  </div>
+
+  <section id="view-overview"></section>
+  <section id="view-region" class="hidden"></section>
+  <section id="view-gantt" class="hidden"></section>
+
+  <footer class="footer">
+    © 2026 <strong>NAUF FOODS GIA LAI</strong> · Báo cáo Tiến độ & Hiện trường (không chứa thông tin chi phí) · Thêm cột <code>Link ảnh</code> trên Google Sheets để tự hiện ảnh hiện trường.
+  </footer>
+</main>
+
+<div class="modal-backdrop" id="settingsModal" onclick="if(event.target===this) closeSettings()">
+  <div class="modal">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+      <h3>⚙ Cấu hình Google Sheets & Ảnh hiện trường</h3>
+      <button class="btn btn-ghost" onclick="closeSettings()">✕</button>
+    </div>
+    <div class="form-row">
+      <label>1. Link hoặc ID Google Sheets (tab DANH MỤC CÔNG VIỆC & NHẬT KÝ)</label>
+      <input class="input" id="cfgSheetId" placeholder="https://docs.google.com/spreadsheets/d/.../edit">
+    </div>
+    <div class="form-row">
+      <label>2. [Tùy chọn bảo mật] URL Apps Script chỉ xuất tab tiến độ</label>
+      <input class="input" id="cfgApiUrl" placeholder="https://script.google.com/macros/s/.../exec">
+    </div>
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0;">
+      <label class="toggle-label"><input type="checkbox" id="cfgAutoSync" checked> Tự làm mới mỗi 5 phút</label>
+      <button class="btn btn-primary" onclick="saveSettings()">Lưu & Đồng bộ</button>
+      <button class="btn" onclick="copyShareLink()">🔗 Copy link kèm Sheet ID</button>
+      <button class="btn" onclick="resetSnapshot()">Khôi phục 20/12</button>
+    </div>
+    <hr style="border:0;border-top:1px solid var(--border);margin:14px 0;">
+    <h4 style="font-size:13px;color:#0e7490;margin-bottom:4px;">📸 Cách hiện ảnh hiện trường thật tự động</h4>
+    <p>Mở tab <code>DANH MỤC CÔNG VIỆC</code> hoặc <code>NHẬT KÝ</code> → thêm 1 cột tiêu đề <strong><code>Link ảnh</code></strong> ở cuối bảng → dán link ảnh Google Drive (đã bật <em>Bất kỳ ai có đường liên kết → Xem</em>). Bấm <strong>↻ Đồng bộ</strong> là ảnh hiện ngay trên thẻ từng hạng mục!</p>
+    <h4 style="font-size:12.5px;color:#0e7490;margin-top:12px;">🔒 Apps Script chỉ xuất tab Tiến độ (giấu 100% tab Tài chính)</h4>
+    <div class="code-box">function doGet() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var tabs = ['DANH MỤC CÔNG VIỆC','NHẬT KÝ'];
+  var out = {};
+  tabs.forEach(function(n){ var sh = ss.getSheetByName(n); out[n] = sh ? sh.getDataRange().getDisplayValues() : []; });
+  return ContentService.createTextOutput(JSON.stringify(out)).setMimeType(ContentService.MimeType.JSON);
+}</div>
+  </div>
+</div>
+
+<div class="modal-backdrop lightbox" id="lightbox" onclick="if(event.target===this) this.classList.remove('open')">
+  <div style="max-width:92vw;text-align:center;">
+    <img id="lbImg" src="" alt="Ảnh hiện trường">
+    <p id="lbCap" style="color:#fff;margin-top:10px;font-size:13px;font-weight:600;"></p>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const EMBEDDED_SNAPSHOT = {"sheetId": "1qcIXvdizpAJmT1BqpNGH6akcPVxkiO8KZ7NDF45aMAM", "snapshotDate": "20/12/2026", "diary": [{"date": "03/10/2026", "site": "VNL Ân Hảo", "task": "Dẫy cỏ vun gốc, bón phân NPK", "detail": "1.000 cây", "result": "Tốt", "days": "", "worker": "Nhân công", "supervisor": "Tâm", "img": ""}, {"date": "24/10/2026", "site": "Tiệm trà HCM", "task": "Bứng cây", "detail": "3 cây", "result": "Tốt", "days": "", "worker": "Nhân công", "supervisor": "Tâm", "img": ""}, {"date": "28/10/2026", "site": "Vườn ươm An Toàn", "task": "Ươm hạt", "detail": "1.200 hạt", "result": "Tốt", "days": "", "worker": "Nhân công", "supervisor": "Tâm", "img": ""}, {"date": "30/10/2026", "site": "Vườn ươm An Toàn", "task": "Ươm hạt", "detail": "1.050 hạt", "result": "Tốt", "days": "", "worker": "Nhân công", "supervisor": "Thương", "img": ""}, {"date": "04/11/2026", "site": "Vườn ươm An Toàn", "task": "Ươm hạt", "detail": "1.600 hạt", "result": "Tốt", "days": "", "worker": "Nhân công", "supervisor": "Thương", "img": ""}, {"date": "07/11/2026", "site": "Vườn ươm An Toàn", "task": "Ủ phân vườn ươm", "detail": "15kg phân tằm, 25kg phân bò, trấu, rỉ mật, Trichoderma, mùn cưa, phân vịt, tro, sơ dừa, cám gạo, sữa chua", "result": "Lên men tốt (KT 14/11)", "days": "", "worker": "Tâm", "supervisor": "Tâm", "img": ""}, {"date": "07/11/2026", "site": "VNL Ân Hảo", "task": "Múc mương chống ngập", "detail": "400 m chiều dài", "result": "Tốt", "days": "", "worker": "Nhà thầu", "supervisor": "Tâm", "img": ""}, {"date": "07/11/2026", "site": "Vườn ươm An Toàn", "task": "Ươm hạt", "detail": "1.500 hạt", "result": "Tốt", "days": "", "worker": "Nhân công", "supervisor": "Tâm", "img": ""}, {"date": "08/11/2026", "site": "Vườn ươm An Toàn", "task": "Ươm hạt", "detail": "1.900 hạt", "result": "Tốt", "days": "", "worker": "Nhân công", "supervisor": "Thương", "img": ""}, {"date": "13/11/2026", "site": "Vườn ươm An Toàn", "task": "Vận chuyển phân chuyến 1", "detail": "1 xe", "result": "Tốt", "days": "", "worker": "Phương", "supervisor": "Tâm", "img": ""}, {"date": "13/11/2026", "site": "Vườn ươm An Toàn", "task": "Ươm hạt", "detail": "150 hạt", "result": "Tốt", "days": "", "worker": "Nhân công", "supervisor": "Nhàn", "img": ""}, {"date": "14/11/2026", "site": "VNL An Toàn", "task": "Vận chuyển phân chuyến 2", "detail": "1 xe", "result": "Tốt", "days": "", "worker": "Phương", "supervisor": "Tâm", "img": ""}, {"date": "15/11/2026", "site": "VNL An Toàn", "task": "Ủ phân", "detail": "580 bao phân bò, 120 bao tro, 80 bao vỏ đậu, 80 bao trấu, 10kg Trichoderma, 20L rỉ mật, 20kg cám gạo", "result": "Tốt", "days": "", "worker": "Nhàn, công ĐP", "supervisor": "Tâm", "img": ""}, {"date": "18/11/2026", "site": "Vườn ươm An Toàn", "task": "Ươm hạt", "detail": "250 hạt", "result": "Tốt", "days": "", "worker": "Nhân công", "supervisor": "Nhàn", "img": ""}, {"date": "21/11/2026", "site": "VNL An Toàn", "task": "Đảo phân", "detail": "Bổ sung oxy & nước, nhiệt độ 55°C", "result": "Tốt", "days": "", "worker": "Nhàn", "supervisor": "Tâm", "img": ""}, {"date": "26/11/2026", "site": "Vườn ươm An Toàn", "task": "Ươm hạt", "detail": "3.000 hạt", "result": "Tốt", "days": "", "worker": "Nhân công", "supervisor": "Nhàn", "img": ""}, {"date": "29/11/2026", "site": "Vườn ươm An Toàn", "task": "Ươm hạt", "detail": "1.070 hạt", "result": "Tốt", "days": "", "worker": "Nhân công", "supervisor": "Nhàn", "img": ""}, {"date": "01/12/2026", "site": "VNL An Toàn", "task": "Phát thực bì", "detail": "0,1 ha", "result": "Tốt", "days": "1", "worker": "Khơ", "supervisor": "Tâm", "img": ""}, {"date": "02/12/2026", "site": "VNL An Toàn", "task": "Phát thực bì", "detail": "0,1 ha", "result": "Tốt", "days": "2", "worker": "Khơ, Hoắc", "supervisor": "Tâm", "img": ""}, {"date": "03/12/2026", "site": "VNL An Toàn", "task": "Phát thực bì", "detail": "0,1 ha", "result": "Tốt", "days": "3", "worker": "Khơ, Hoắc, Vũ", "supervisor": "Tâm", "img": ""}, {"date": "05/12/2026", "site": "VNL An Toàn", "task": "Đảo phân", "detail": "2 đống", "result": "Tốt", "days": "0,5", "worker": "Nhàn", "supervisor": "Tâm", "img": ""}, {"date": "06/12/2026", "site": "Vườn ươm An Toàn", "task": "Nhổ cỏ, bón phân, tưới nước", "detail": "2.000 cây", "result": "Tốt", "days": "", "worker": "Nhàn", "supervisor": "Tâm", "img": ""}, {"date": "07/12/2026", "site": "VNL An Toàn", "task": "Phát thực bì", "detail": "0,1 ha", "result": "Tốt", "days": "3", "worker": "Khơ, Hoắc, Vũ", "supervisor": "Tâm", "img": ""}, {"date": "07/12/2026", "site": "Vườn ươm An Toàn", "task": "Chở, bỏ phân, tưới phân nước", "detail": "2.000 cây", "result": "Tốt", "days": "", "worker": "Nhàn", "supervisor": "Tâm", "img": ""}, {"date": "08/12/2026", "site": "VNL An Toàn", "task": "Phát thực bì", "detail": "0,1 ha", "result": "Tốt", "days": "3", "worker": "Khơ, Hoắc, Vũ", "supervisor": "Tâm", "img": ""}, {"date": "08/12/2026", "site": "Vườn ươm An Toàn", "task": "Làm đất, đem cây ra ngoài", "detail": "310 cây", "result": "Tốt", "days": "", "worker": "Nhàn", "supervisor": "Tâm", "img": ""}, {"date": "09/12/2026", "site": "VNL An Toàn", "task": "Phát thực bì", "detail": "0,1 ha", "result": "Tốt", "days": "3", "worker": "Nhàn", "supervisor": "Tâm", "img": ""}, {"date": "09/12/2026", "site": "Vườn ươm An Toàn", "task": "Chở, bỏ phân, tưới phân nước", "detail": "230 cây", "result": "Tốt", "days": "", "worker": "Nhàn", "supervisor": "Tâm", "img": ""}], "tasks": [{"site": "VNL Ân Hảo", "name": "Dẫy cỏ + vun gốc (ha)", "plan": "1", "actual": "1", "pct": 100, "status": "Đã hoàn thành", "pStart": "2026-10-03", "pEnd": "2026-12-31", "aStart": "2026-10-03", "aEnd": "2026-10-11", "planDate": "03/10 – 12/2026", "actDate": "03/10 – 11/10/2026", "note": "Ngày 03/10 thực hiện 1.000 cây; giữa T12 tiếp tục phát cỏ bổ sung", "overdue": false, "img": ""}, {"site": "VNL Ân Hảo", "name": "Bón phân (ha)", "plan": "1", "actual": "1", "pct": 100, "status": "Đã hoàn thành", "pStart": "2026-10-03", "pEnd": "2026-12-31", "aStart": "2026-10-03", "aEnd": "2026-10-11", "planDate": "03/10 – 12/2026", "actDate": "03/10 – 11/10/2026", "note": "Bón NPK & bổ sung Lân Supe Lâm Thao", "overdue": false, "img": ""}, {"site": "VNL Ân Hảo", "name": "Bấm cành tạo tán (ha)", "plan": "1", "actual": "0.7", "pct": 70, "status": "Đang thi công", "pStart": "2026-11-03", "pEnd": "2026-12-31", "aStart": "2026-10-10", "aEnd": "", "planDate": "03/11 – 12/2026", "actDate": "10/10/2026 – nay", "note": "Tạo tán mâm xôi / tròn; chưa ghi ngày xong", "overdue": false, "img": ""}, {"site": "VNL Ân Hảo", "name": "Múc rãnh thoát nước (ha)", "plan": "0.3", "actual": "0.3", "pct": 100, "status": "Đã hoàn thành", "pStart": "2026-11-05", "pEnd": "2026-11-06", "aStart": "2026-11-07", "aEnd": "2026-11-07", "planDate": "05/11 – 06/11/2026", "actDate": "07/11/2026", "note": "400m mương chống ngập mùa mưa", "overdue": false, "img": ""}, {"site": "VNL Ân Hảo", "name": "Bứng cây (cây)", "plan": "3", "actual": "3", "pct": 100, "status": "Đã hoàn thành", "pStart": "2026-10-20", "pEnd": "2026-10-20", "aStart": "2026-10-24", "aEnd": "2026-10-25", "planDate": "20/10/2026", "actDate": "24/10 – 25/10/2026", "note": "Bó bầu chuyển Tiệm trà HCM", "overdue": false, "img": ""}, {"site": "VNL Ân Hảo", "name": "Bón thúc (ha)", "plan": "1", "actual": "0", "pct": 0, "status": "Chưa bắt đầu", "pStart": "2026-12-31", "pEnd": "2027-01-25", "aStart": "", "aEnd": "", "planDate": "31/12/2026 – 25/01/2027", "actDate": "—", "note": "Sắp đến kỳ triển khai", "overdue": false, "img": ""}, {"site": "Vườn ươm An Toàn", "name": "Vào bầu (hạt)", "plan": "7.800", "actual": "7.800", "pct": 100, "status": "Đã hoàn thành", "pStart": "2026-10-03", "pEnd": "2026-10-11", "aStart": "2026-10-03", "aEnd": "2026-10-26", "planDate": "03/10 – 11/10/2026", "actDate": "03/10/2026 – nay", "note": "Chưa ghi ngày kết thúc trên sheet", "overdue": false, "img": ""}, {"site": "Vườn ươm An Toàn", "name": "Tách hạt (hạt)", "plan": "11.500", "actual": "11.500", "pct": 100, "status": "Đã hoàn thành", "pStart": "2026-10-05", "pEnd": "2026-10-07", "aStart": "2026-10-05", "aEnd": "2026-10-06", "planDate": "05/10 – 07/10/2026", "actDate": "05/10 – 06/10/2026", "note": "Hoàn tất đúng hạn", "overdue": false, "img": ""}, {"site": "Vườn ươm An Toàn", "name": "Ngâm + ủ hạt (hạt)", "plan": "11.500", "actual": "11.500", "pct": 100, "status": "Đã hoàn thành", "pStart": "2026-10-09", "pEnd": "2026-10-16", "aStart": "2026-10-09", "aEnd": "2026-11-18", "planDate": "09/10 – 16/10/2026", "actDate": "09/10 – 18/11/2026", "note": "Đã xong các mẻ ngâm ủ", "overdue": false, "img": ""}, {"site": "Vườn ươm An Toàn", "name": "Ươm hạt (hạt)", "plan": "11.500", "actual": "11.720*", "pct": 100, "status": "Đang thi công", "pStart": "2026-10-12", "pEnd": "2026-10-20", "aStart": "2026-10-28", "aEnd": "2026-11-29", "planDate": "12/10 – 20/10/2026", "actDate": "28/10 – 29/11/2026", "note": "*Nhật ký ghi đủ 11.720 hạt (101,9%); Danh mục mới ghi 7.800", "overdue": false, "img": ""}, {"site": "Vườn ươm An Toàn", "name": "Làm mái che, bắt nước tưới bầu", "plan": "1", "actual": "1", "pct": 100, "status": "Đã hoàn thành", "pStart": "2026-10-11", "pEnd": "2026-10-12", "aStart": "2026-10-25", "aEnd": "2026-10-30", "planDate": "11/10 – 12/10/2026", "actDate": "25/10 – 30/10/2026", "note": "Khung lưới lan + hệ thống tưới bầu", "overdue": false, "img": ""}, {"site": "Vườn ươm An Toàn", "name": "Ghép mắt (cây)", "plan": "7.500", "actual": "0", "pct": 0, "status": "Chưa bắt đầu", "pStart": "2027-02-01", "pEnd": "2027-03-01", "aStart": "", "aEnd": "", "planDate": "01/02 – 01/03/2027", "actDate": "—", "note": "Trọng điểm quý I/2027", "overdue": false, "img": ""}, {"site": "VNL An Toàn", "name": "Làm đất (ha)", "plan": "4", "actual": "2", "pct": 50, "status": "Đang thi công", "pStart": "2026-11-05", "pEnd": "2026-11-20", "aStart": "2026-12-05", "aEnd": "", "planDate": "05/11 – 20/11/2026", "actDate": "05/12/2026 – nay", "note": "Nhật ký phát thực bì 01–09/12 mới ghi 0,6 ha", "overdue": false, "img": ""}, {"site": "VNL An Toàn", "name": "Gieo đậu phộng (ha)", "plan": "3.5", "actual": "0", "pct": 0, "status": "Chưa bắt đầu", "pStart": "2026-12-15", "pEnd": "2026-12-30", "aStart": "", "aEnd": "", "planDate": "15/12 – 30/12/2026", "actDate": "—", "note": "⚠️ Quá mốc bắt đầu 15/12", "overdue": true, "img": ""}, {"site": "VNL An Toàn", "name": "Bắt điện", "plan": "1", "actual": "0", "pct": 0, "status": "Chưa bắt đầu", "pStart": "2026-11-10", "pEnd": "2026-11-20", "aStart": "", "aEnd": "", "planDate": "10/11 – 20/11/2026", "actDate": "—", "note": "⚠️ Trễ tiến độ 1 tháng", "overdue": true, "img": ""}, {"site": "VNL An Toàn", "name": "Làm hàng rào (ha)", "plan": "1", "actual": "1", "pct": 100, "status": "Đã hoàn thành", "pStart": "2027-04-02", "pEnd": "2027-04-30", "aStart": "2026-11-10", "aEnd": "2026-11-13", "planDate": "02/04 – 30/04/2027", "actDate": "10/11 – 13/11/2026", "note": "Vượt tiến độ", "overdue": false, "img": ""}, {"site": "VNL An Toàn", "name": "Múc hồ chứa nước (cái)", "plan": "1", "actual": "1", "pct": 100, "status": "Đã hoàn thành", "pStart": "2027-03-02", "pEnd": "2027-03-30", "aStart": "2026-12-02", "aEnd": "2026-12-04", "planDate": "02/03 – 30/03/2027", "actDate": "02/12 – 04/12/2026", "note": "Vượt tiến độ", "overdue": false, "img": ""}, {"site": "VNL An Toàn", "name": "Làm nhà sàn (cái)", "plan": "1", "actual": "0", "pct": 0, "status": "Chưa bắt đầu", "pStart": "2027-01-11", "pEnd": "2027-02-01", "aStart": "", "aEnd": "", "planDate": "11/01 – 01/02/2027", "actDate": "—", "note": "", "overdue": false, "img": ""}, {"site": "VNL An Toàn", "name": "Bắt nước", "plan": "—", "actual": "0", "pct": 0, "status": "Chưa bắt đầu", "pStart": "2027-03-02", "pEnd": "2027-03-30", "aStart": "", "aEnd": "", "planDate": "02/03 – 30/03/2027", "actDate": "—", "note": "", "overdue": false, "img": ""}, {"site": "VNL An Toàn", "name": "Thu hoạch đậu (ha)", "plan": "3.5", "actual": "0", "pct": 0, "status": "Chưa bắt đầu", "pStart": "2027-05-01", "pEnd": "2027-05-30", "aStart": "", "aEnd": "", "planDate": "01/05 – 30/05/2027", "actDate": "—", "note": "Dự kiến thu 4 tấn vỏ khô", "overdue": false, "img": ""}, {"site": "VNL An Toàn", "name": "Vận chuyển Hòe lên AT (cây)", "plan": "6.500", "actual": "0", "pct": 0, "status": "Chưa bắt đầu", "pStart": "2027-06-01", "pEnd": "2027-06-02", "aStart": "", "aEnd": "", "planDate": "01/06 – 02/06/2027", "actDate": "—", "note": "", "overdue": false, "img": ""}, {"site": "VNL An Toàn", "name": "Đào hố - bón lót (ha)", "plan": "3.7", "actual": "0", "pct": 0, "status": "Chưa bắt đầu", "pStart": "2027-06-01", "pEnd": "2027-06-30", "aStart": "", "aEnd": "", "planDate": "01/06 – 30/06/2027", "actDate": "—", "note": "5.600 hố (40×40×40 cm)", "overdue": false, "img": ""}, {"site": "VNL An Toàn", "name": "Trồng cây chắn gió (cây)", "plan": "450", "actual": "0", "pct": 0, "status": "Chưa bắt đầu", "pStart": "2027-07-01", "pEnd": "2027-07-15", "aStart": "", "aEnd": "", "planDate": "01/07 – 15/07/2027*", "actDate": "—", "note": "*Sheet ghi nhầm năm 2026", "overdue": false, "img": ""}, {"site": "VNL An Toàn", "name": "Trồng Hòe (ha)", "plan": "3.7", "actual": "0", "pct": 0, "status": "Chưa bắt đầu", "pStart": "2027-07-15", "pEnd": "2027-08-30", "aStart": "", "aEnd": "", "planDate": "15/07 – 30/08/2027", "actDate": "—", "note": "", "overdue": false, "img": ""}, {"site": "VNL An Toàn", "name": "Dặm (ha)", "plan": "3.7", "actual": "0", "pct": 0, "status": "Chưa bắt đầu", "pStart": "2027-09-15", "pEnd": "2027-10-15", "aStart": "", "aEnd": "", "planDate": "15/09 – 15/10/2027", "actDate": "—", "note": "", "overdue": false, "img": ""}], "sowingLog": [{"date": "28/10", "qty": 1200}, {"date": "30/10", "qty": 1050}, {"date": "04/11", "qty": 1600}, {"date": "07/11", "qty": 1500}, {"date": "08/11", "qty": 1900}, {"date": "13/11", "qty": 150}, {"date": "18/11", "qty": 250}, {"date": "26/11", "qty": 3000}, {"date": "29/11", "qty": 1070}], "clearingLog": [{"date": "01/12", "ha": 0.1, "workers": 1}, {"date": "02/12", "ha": 0.1, "workers": 2}, {"date": "03/12", "ha": 0.1, "workers": 3}, {"date": "07/12", "ha": 0.1, "workers": 3}, {"date": "08/12", "ha": 0.1, "workers": 3}, {"date": "09/12", "ha": 0.1, "workers": 3}], "dataNotes": [{"tab": "DANH MỤC CÔNG VIỆC vs NHẬT KÝ", "issue": "Hạt ươm chưa cộng đủ 2 đợt cuối", "detail": "Danh mục công việc mới ghi 7.800 hạt; cộng dồn Nhật ký (28/10–29/11) đạt 11.720 / 11.500 hạt (101,9%)."}, {"tab": "DANH MỤC CÔNG VIỆC", "issue": "Nhầm năm ở mục Trồng cây chắn gió", "detail": "Bảng gốc ghi 01/07/2026 – 15/07/2026 thay vì năm 2027 (báo cáo đã hiển thị theo năm 2027 để đúng biểu đồ Gantt)."}, {"tab": "DANH MỤC CÔNG VIỆC vs NHẬT KÝ", "issue": "Chênh diện tích làm đất / phát thực bì", "detail": "Danh mục ghi Làm đất đạt 2/4 ha; Nhật ký phát thực bì 01/12–09/12 mới ghi 0,6 ha (6 ngày × 0,1 ha, 15 công)."}]};
+
+const urlParams = new URLSearchParams(location.search);
+function extractSheetId(input){ const m = String(input||'').match(/\/d\/([a-zA-Z0-9_\-]+)/); return m ? m[1] : String(input||'').trim(); }
+
+let state = {
+  sheetId: urlParams.get('sheet') ? extractSheetId(urlParams.get('sheet')) : (localStorage.getItem('nfgl_prog_sheet_id') || EMBEDDED_SNAPSHOT.sheetId),
+  apiUrl: urlParams.get('api') || localStorage.getItem('nfgl_prog_api_url') || '',
+  autoSync: localStorage.getItem('nfgl_prog_autosync') !== 'false',
+  data: structuredClone(EMBEDDED_SNAPSHOT),
+  isLive: false, liveTabs: [], lastSync: null,
+  activeTab: 'overview', selectedWeek: 'ALL', diaryQuery: ''
+};
+let charts = {}, autoTimer = null;
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const COMPANY_NAME = 'NAUF FOODS GIA LAI';
+const COMPANY_LOGO = document.querySelector('.brand-logo img')?.src || '';
+const heroBrandRow = () => `<div class="hero-brand-row"><span class="hero-logo-pill"><img src="${COMPANY_LOGO}" alt="${COMPANY_NAME}"></span><span class="hero-company-lbl">${COMPANY_NAME}</span></div>`;
+const fmtPct = (a,b) => b ? ((a/b)*100).toFixed(1).replace('.',',') + '%' : '0%';
+function showToast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.style.display='block'; clearTimeout(t._tm); t._tm=setTimeout(()=>t.style.display='none',3200); }
+function parseDateParts(s){
+  const m = String(s||'').match(/(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{2,4})/); if (!m) return null;
+  let y = parseInt(m[3],10); if (y < 100) y += 2000;
+  return { d:parseInt(m[1],10), m:parseInt(m[2],10), y };
+}
+function dateSortVal(s){ const p=parseDateParts(s); return p?p.y*10000+p.m*100+p.d:0; }
+function toISOWeek(s){
+  const p = parseDateParts(s); if (!p) return null;
+  const dt = new Date(Date.UTC(p.y, p.m-1, p.d)); const dn = dt.getUTCDay()||7;
+  const mon = new Date(dt); mon.setUTCDate(dt.getUTCDate()-(dn-1));
+  const sun = new Date(mon); sun.setUTCDate(mon.getUTCDate()+6);
+  const thu = new Date(dt); thu.setUTCDate(dt.getUTCDate()+(4-dn));
+  const ys = new Date(Date.UTC(thu.getUTCFullYear(),0,1));
+  const wk = Math.ceil((((thu-ys)/86400000)+1)/7);
+  const pad = n => String(n).padStart(2,'0');
+  return { key:`${thu.getUTCFullYear()}-W${pad(wk)}`, label:`Tuần ${wk} (${pad(mon.getUTCDate())}/${pad(mon.getUTCMonth()+1)}–${pad(sun.getUTCDate())}/${pad(sun.getUTCMonth()+1)}/${sun.getUTCFullYear()})` };
+}
+function driveThumbUrl(url){
+  const u = String(url||'').trim(); if (!u || !/^https?:\/\//i.test(u)) return '';
+  const m = u.match(/\/d\/([a-zA-Z0-9_\-]+)/) || u.match(/[?&]id=([a-zA-Z0-9_\-]+)/);
+  if (u.includes('drive.google.com') && m) return `https://drive.google.com/thumbnail?id=${m[1]}&sz=w1000`;
+  return u;
+}
+function openLightbox(src, cap){ document.getElementById('lbImg').src=src; document.getElementById('lbCap').textContent=cap||''; document.getElementById('lightbox').classList.add('open'); }
+const siteBadgeClass = s => s==='VNL An Toàn'?'chip-site-at':s==='VNL Ân Hảo'?'chip-site-ah':s==='Vườn ươm An Toàn'?'chip-site-vu':'chip-site-hcm';
+const taskBadgeClass = tk => tk.overdue?'chip-overdue':(tk.status||'').includes('hoàn thành')?'chip-done':(tk.status||'').includes('Đang')?'chip-wip':'chip-todo';
+function destroyCharts(){ Object.values(charts).forEach(c=>{ try{c.destroy();}catch(e){} }); charts={}; }
+
+function taskStats(site=null){
+  const arr = site ? state.data.tasks.filter(t=>t.site===site) : state.data.tasks;
+  const done = arr.filter(t=>t.status.includes('hoàn thành')).length;
+  const wip = arr.filter(t=>t.status.includes('Đang')).length;
+  const overdue = arr.filter(t=>t.overdue).length;
+  const todo = arr.length - done - wip;
+  return { total:arr.length, done, wip, todo, overdue, pct:arr.length?Math.round(done/arr.length*100):0 };
+}
+const sowingSum = () => (state.data.sowingLog||[]).reduce((s,x)=>s+(Number(x.qty)||0),0);
+
+function populateWeekSelect(){
+  const map = {};
+  (state.data.diary||[]).forEach(d=>{ const w=toISOWeek(d.date); if(w){ if(!map[w.key]) map[w.key]={label:w.label,count:0}; map[w.key].count++; } });
+  const keys = Object.keys(map).sort().reverse();
+  document.getElementById('weekSelect').innerHTML = `<option value="ALL">Tất cả tuần (${(state.data.diary||[]).length} nhật ký)</option>` +
+    keys.map(k=>`<option value="${k}" ${state.selectedWeek===k?'selected':''}>${esc(map[k].label)} · ${map[k].count} việc</option>`).join('');
+}
+function onWeekChange(wk){ state.selectedWeek = wk; switchTab(state.activeTab, false); }
+
+function updateHeader(){
+  const ah=taskStats('VNL Ân Hảo'), at=taskStats('VNL An Toàn'), vu=taskStats('Vườn ươm An Toàn');
+  document.getElementById('badge-ah').textContent = `${ah.done}/${ah.total}`;
+  document.getElementById('badge-at').textContent = `${at.done}/${at.total}`;
+  document.getElementById('badge-vu').textContent = `${vu.done}/${vu.total}`;
+  document.getElementById('openSheetBtn').href = `https://docs.google.com/spreadsheets/d/${state.sheetId}/edit`;
+  populateWeekSelect();
+  const dot=document.getElementById('syncDot'), txt=document.getElementById('syncText'), bn=document.getElementById('modeBanner');
+  if (state.isLive && state.lastSync){
+    dot.className='status-dot live'; txt.textContent=`Live · ${state.lastSync}`; bn.className='banner live-ok';
+    document.getElementById('bannerTitle').textContent=`Đã đồng bộ trực tiếp tiến độ lúc ${state.lastSync}.`;
+    document.getElementById('bannerBody').textContent=` (${state.liveTabs.join(', ')}) — Không tải bất kỳ dữ liệu chi phí nào.`;
+  } else {
+    dot.className='status-dot'; txt.textContent=`Snapshot ${state.data.snapshotDate}`; bn.className='banner';
+    document.getElementById('bannerTitle').textContent=`Đang hiển thị tiến độ cập nhật ngày ${state.data.snapshotDate}.`;
+    document.getElementById('bannerBody').innerHTML=' Bản này hoàn toàn độc lập với báo cáo tài chính — chỉ đọc tab <code>DANH MỤC CÔNG VIỆC</code> & <code>NHẬT KÝ</code>.';
+  }
+}
+
+function regionCard(key, icon, sub, color, softBg, st){
+  const doneP = st.total?st.done/st.total*100:0;
+  const wipP = st.total?st.wip/st.total*100:0;
+  const ovP = st.total?st.overdue/st.total*100:0;
+  return `
+    <div class="region-card" onclick="switchTab('${key}')">
+      <div class="rc-top">
+        <div class="rc-title"><div class="rc-icon" style="background:${softBg};color:${color}">${icon}</div><div><h4>${esc(key)}</h4><span>${esc(sub)}</span></div></div>
+        ${st.overdue?`<span class="chip chip-overdue">⚠️ ${st.overdue} trễ hạn</span>`:`<span class="chip chip-done">Đúng tiến độ</span>`}
+      </div>
+      <div>
+        <div class="rc-pct" style="color:${color}">${st.done}/${st.total} <span style="font-size:14px;font-weight:700;color:var(--muted);">(${st.pct}%)</span></div>
+        <div class="progress" style="margin-top:7px;"><span style="width:${doneP}%;background:#16a34a"></span><span style="width:${wipP}%;background:#0284c7"></span><span style="width:${ovP}%;background:#dc2626"></span></div>
+      </div>
+      <div class="rc-stats">
+        <div><strong style="color:#166534">${st.done}</strong><span>Hoàn thành</span></div>
+        <div><strong style="color:#0369a1">${st.wip}</strong><span>Đang làm</span></div>
+        <div><strong style="color:${st.overdue?'#b91c1c':'inherit'}">${st.todo}</strong><span>Chưa bắt đầu</span></div>
+      </div>
+      <div class="rc-link">Xem thẻ tiến độ, hình ảnh & nhật ký →</div>
+    </div>`;
+}
+
+function renderOverview(){
+  const all = taskStats(), ah = taskStats('VNL Ân Hảo'), at = taskStats('VNL An Toàn'), vu = taskStats('Vườn ươm An Toàn');
+  const sow = sowingSum();
+  const wk = state.selectedWeek;
+  const diaryFiltered = (state.data.diary||[])
+    .filter(d => (wk==='ALL' || toISOWeek(d.date)?.key===wk))
+    .filter(d => !state.diaryQuery || `${d.site} ${d.task} ${d.detail} ${d.worker} ${d.date}`.toLowerCase().includes(state.diaryQuery.toLowerCase()))
+    .sort((a,b)=>dateSortVal(b.date)-dateSortVal(a.date));
+
+  document.getElementById('view-overview').innerHTML = `
+    <div class="region-hero hero-overview">
+      <div>${heroBrandRow()}<h2>Tiến độ Công việc & Nhật ký Hiện trường 3 Vùng</h2><p>Theo dõi hạng mục hoàn thành, đang thi công, cảnh báo trễ hạn, nhật ký hằng ngày và thư viện ảnh nghiệm thu tách riêng cho <strong>VNL Ân Hảo</strong>, <strong>VNL An Toàn</strong> và <strong>Vườn ươm An Toàn</strong>.</p></div>
+      <div class="hero-meta"><div class="hero-chip">📅 Cập nhật: ${state.data.snapshotDate}</div><div class="hero-chip">✅ ${all.done}/${all.total} hoàn thành</div><div class="hero-chip">🌾 ${sow.toLocaleString('vi-VN')} hạt đã ươm</div></div>
+    </div>
+    <div class="kpi-grid">
+      <div class="card kpi-card" style="--accent:#16a34a"><div class="kpi-label">Hạng mục hoàn thành</div><div class="kpi-value">${all.done} / ${all.total}</div><span class="kpi-tag tag-green">${all.pct}% tổng khối lượng đầu việc</span></div>
+      <div class="card kpi-card" style="--accent:#0284c7"><div class="kpi-label">Đang thi công</div><div class="kpi-value">${all.wip}</div><span class="kpi-tag tag-blue">Bấm cành · Ươm hạt · Làm đất</span></div>
+      <div class="card kpi-card" style="--accent:#dc2626"><div class="kpi-label">Cảnh báo quá mốc KH</div><div class="kpi-value" style="color:${all.overdue?'var(--danger)':'inherit'}">${all.overdue}</div><span class="kpi-tag ${all.overdue?'tag-red':'tag-green'}">${all.overdue?'Bắt điện · Gieo đậu phộng':'Không có việc trễ'}</span></div>
+      <div class="card kpi-card" style="--accent:#0e7490"><div class="kpi-label">Tiến độ ươm hạt (Nhật ký)</div><div class="kpi-value">${sow.toLocaleString('vi-VN')}</div><span class="kpi-tag tag-green">Đạt ${fmtPct(sow,11500)} KH (11.500 hạt)</span></div>
+    </div>
+    <div class="grid-3">
+      ${regionCard('VNL Ân Hảo','🌳','1 ha · Thoát nước, tạo tán, chăm sóc','#b45309','#fef3c7',ah)}
+      ${regionCard('VNL An Toàn','⛰️','4 ha · Rào, hồ chứa, làm đất, đậu phộng','#15803d','#e6f6ec',at)}
+      ${regionCard('Vườn ươm An Toàn','🌱',`${sow.toLocaleString('vi-VN')} hạt · Nhà che, bầu, ghép mắt`,'#0369a1','#e0f2fe',vu)}
+    </div>
+    <div class="card section-gap">
+      <div class="card-head"><div><h3>🗺️ Sơ đồ Vận hành & Liên kết giữa 3 Vùng</h3><p>Luồng triển khai kỹ thuật từ chăm sóc cây mẹ, nhân giống đến xuống giống đại trà năm 2027.</p></div></div>
+      <div class="pipeline">
+        <div class="pipe-step"><span class="num" style="background:#fef3c7;color:#92400e;">VÙNG 1 · VNL ÂN HẢO</span><h4>Thoát nước & Tạo tán</h4><p>400m mương chống ngập, bón NPK/Lân, bấm cành 0,7/1 ha, bứng 3 cây HCM.</p><div class="metric">${ah.done}/${ah.total} việc hoàn thành</div></div>
+        <div class="pipe-step"><span class="num" style="background:#e0f2fe;color:#075985;">VÙNG 2 · VƯỜN ƯƠM AT</span><h4>Ươm hạt & Ghép mắt</h4><p>7.800 bầu, 11.720 hạt đã ươm (đang xuất vườn), dự kiến ghép 7.500 mắt T2/2027.</p><div class="metric">${vu.done}/${vu.total} việc hoàn thành</div></div>
+        <div class="pipe-step"><span class="num" style="background:#dcfce7;color:#166534;">VÙNG 3 · VNL AN TOÀN</span><h4>Hạ tầng & Cải tạo đất</h4><p>Rào 1 ha & hồ chứa xong sớm, ủ 2 đống phân (55°C). Cần đẩy nhanh Bắt điện & Đậu phộng.</p><div class="metric">${at.done}/${at.total} việc hoàn thành</div></div>
+        <div class="pipe-step"><span class="num" style="background:#e2e8f0;color:#334155;">MỐC 2027 · ĐẠI TRÀ</span><h4>Thu đậu & Trồng 3,7 ha</h4><p>T5 thu đậu phộng; T6 chở 6.500 cây Hòe & đào 5.600 hố; T7–T8 trồng 3,7 ha.</p><div class="metric">Xem chi tiết ở tab Gantt →</div></div>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card"><div class="card-head"><div><h3>📊 Trạng thái Hạng mục theo 3 Vùng</h3><p>So sánh số lượng việc hoàn thành, đang làm và chưa bắt đầu.</p></div></div><div class="chart-box"><canvas id="chTaskStack"></canvas></div></div>
+      <div class="card"><div class="card-head"><div><h3>🌾 Tiến độ Ươm hạt theo đợt (Nhật ký)</h3><p>Cột: hạt gieo trong ngày · Đường: lũy kế hạt ươm.</p></div></div><div class="chart-box"><canvas id="chSowOv"></canvas></div></div>
+    </div>
+    <div class="card section-gap">
+      <div class="card-head"><div><h3>📌 Lưu ý kiểm tra số liệu tiến độ trên Sheet</h3><p>Các mục cần cập nhật lại trên tab <code>DANH MỤC CÔNG VIỆC</code>.</p></div></div>
+      <div class="note-list">${state.data.dataNotes.map(n=>`<div class="note-item"><div class="src">${esc(n.tab)}</div><strong>${esc(n.issue)}</strong><span>${esc(n.detail)}</span></div>`).join('')}</div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div><h3>📝 Nhật ký công việc (${diaryFiltered.length} dòng)${wk!=='ALL'?' · '+wk:''}</h3><p>Dữ liệu trực tiếp từ tab <code>NHẬT KÝ</code>.</p></div>
+        <button class="btn" onclick="exportDiaryCSV()">⬇ Xuất CSV</button>
+      </div>
+      <div class="table-controls"><input class="input search" placeholder="Tìm công việc, vùng, người thực hiện, ngày..." value="${esc(state.diaryQuery)}" oninput="state.diaryQuery=this.value;renderOverview()"></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Ngày</th><th>Vùng</th><th>Công việc</th><th>Chi tiết & Khối lượng</th><th>Kết quả</th><th>Thực hiện / Giám sát</th><th>Ảnh</th></tr></thead>
+        <tbody>${diaryFiltered.map(d=>{
+          const th = driveThumbUrl(d.img);
+          return `<tr><td style="white-space:nowrap">${esc(d.date)}</td><td><span class="chip ${siteBadgeClass(d.site)}">${esc(d.site)}</span></td><td><strong>${esc(d.task)}</strong></td><td>${esc(d.detail)}</td><td><span class="chip chip-done">${esc(d.result||'Tốt')}</span></td><td style="color:#475569">${esc(d.worker)} / ${esc(d.supervisor)}</td><td>${th?`<button class="btn" style="padding:3px 7px;font-size:11px;" onclick="openLightbox('${esc(th)}','${esc(d.date+' · '+d.task)}')">Xem ảnh</button>`:'—'}</td></tr>`;
+        }).join('') || `<tr><td colspan="7" style="text-align:center;color:#64748b;padding:20px;">Không có nhật ký khớp bộ lọc.</td></tr>`}</tbody>
+      </table></div>
+    </div>`;
+
+  charts.ts = new Chart(document.getElementById('chTaskStack'), {
+    type:'bar', data:{ labels:['VNL Ân Hảo','Vườn ươm An Toàn','VNL An Toàn'], datasets:[
+      {label:'Đã hoàn thành',data:[ah.done,vu.done,at.done],backgroundColor:'#16a34a',borderRadius:4},
+      {label:'Đang thi công',data:[ah.wip,vu.wip,at.wip],backgroundColor:'#0284c7',borderRadius:4},
+      {label:'Trễ mốc KH',data:[ah.overdue,vu.overdue,at.overdue],backgroundColor:'#dc2626',borderRadius:4},
+      {label:'Chưa bắt đầu (kế hoạch)',data:[ah.todo-ah.overdue,vu.todo-vu.overdue,at.todo-at.overdue],backgroundColor:'#cbd5e1',borderRadius:4},
+    ]},
+    options:{ responsive:true,maintainAspectRatio:false,animation:false,plugins:{legend:{position:'bottom',labels:{boxWidth:11,font:{size:11}}}},scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,beginAtZero:true,ticks:{stepSize:2},grid:{color:'#edf2f4'}}} }
+  });
+  const sl = state.data.sowingLog; let c=0; const sCum = sl.map(x=>{c+=x.qty;return c;});
+  charts.sow = new Chart(document.getElementById('chSowOv'), {
+    data:{ labels:sl.map(x=>x.date), datasets:[
+      {type:'bar',label:'Hạt ươm/ngày',data:sl.map(x=>x.qty),backgroundColor:'#0284c7',borderRadius:5,yAxisID:'y'},
+      {type:'line',label:'Lũy kế',data:sCum,borderColor:'#15803d',borderWidth:2.5,pointRadius:4,tension:.25,yAxisID:'y1'}
+    ]},
+    options:{ responsive:true,maintainAspectRatio:false,animation:false,plugins:{legend:{position:'bottom',labels:{boxWidth:11,font:{size:11}}},tooltip:{callbacks:{label:ctx=>`${ctx.dataset.label}: ${Number(ctx.raw).toLocaleString('vi-VN')} hạt`}}},scales:{x:{grid:{display:false}},y:{beginAtZero:true,grid:{color:'#edf2f4'}},y1:{position:'right',beginAtZero:true,grid:{drawOnChartArea:false}}} }
+  });
+}
+
+function renderRegionView(site){
+  const st = taskStats(site), tasks = state.data.tasks.filter(t=>t.site===site);
+  const wk = state.selectedWeek;
+  const diary = (state.data.diary||[]).filter(d=>d.site===site && (wk==='ALL'||toISOWeek(d.date)?.key===wk)).sort((a,b)=>dateSortVal(b.date)-dateSortVal(a.date));
+  const isNursery = site==='Vườn ươm An Toàn', isAT = site==='VNL An Toàn';
+  const meta = {
+    'VNL Ân Hảo':{cls:'hero-ah',icon:'🌳',desc:'Quy mô 1 ha — múc 400m mương chống ngập, dẫy cỏ vun gốc, bón NPK/Lân, bấm cành tạo tán (0,7/1 ha) và bứng 3 cây HCM.'},
+    'VNL An Toàn':{cls:'hero-at',icon:'⛰️',desc:'Quy mô 4 ha — hoàn thành sớm rào kẽm gai & hồ chứa nước; ủ 2 đống phân vi sinh (55°C); cần đẩy nhanh Bắt điện và Gieo đậu phộng 3,5 ha.'},
+    'Vườn ươm An Toàn':{cls:'hero-vu',icon:'🌱',desc:`Trung tâm nhân giống — vào 7.800 bầu, dựng nhà che & tưới, gieo ${sowingSum().toLocaleString('vi-VN')} hạt Hòe (101,9% KH), chuẩn bị ghép 7.500 mắt T2/2027.`}
+  }[site];
+
+  document.getElementById('view-region').innerHTML = `
+    <div class="region-hero ${meta.cls}">
+      <div>${heroBrandRow()}<h2>${meta.icon} Tiến độ · ${esc(site)}</h2><p>${meta.desc}</p></div>
+      <div class="hero-meta"><div class="hero-chip">✅ ${st.done}/${st.total} xong (${st.pct}%)</div><div class="hero-chip">🔵 ${st.wip} đang làm</div>${st.overdue?`<div class="hero-chip">⚠️ ${st.overdue} trễ hạn</div>`:''}</div>
+    </div>
+    ${isNursery?`<div class="card section-gap"><div class="card-head"><div><h3>🌾 Biểu đồ Ươm hạt theo đợt (28/10 – 29/11/2026)</h3><p>Tổng cộng dồn Nhật ký: <strong>${sowingSum().toLocaleString('vi-VN')} / 11.500 hạt</strong>.</p></div><span class="chip chip-done">${fmtPct(sowingSum(),11500)} KH</span></div><div class="chart-box short"><canvas id="chRegSow"></canvas></div></div>`:''}
+    ${isAT?`<div class="card section-gap"><div class="card-head"><div><h3>🚜 Tiến độ Phát thực bì theo ngày (Nhật ký 01–09/12/2026)</h3><p>Mỗi ngày đạt 0,1 ha · Tổng nhật ký ghi nhận <strong>0,6 ha</strong> (Danh mục ghi Làm đất 2/4 ha).</p></div></div><div class="chart-box short"><canvas id="chRegClear"></canvas></div></div>`:''}
+    <div class="card section-gap">
+      <div class="card-head"><div><h3>📸 Thẻ tiến độ & Hình ảnh từng hạng mục — ${esc(site)}</h3><p>Ảnh hiện trường tự động hiển thị khi bạn dán link Google Drive vào cột <code>Link ảnh</code> trên tab <code>DANH MỤC CÔNG VIỆC</code>.</p></div></div>
+      <div class="task-cards">${tasks.map((tk,i)=>{
+        const th = driveThumbUrl(tk.img), pct = tk.pct!==undefined?tk.pct:(tk.status.includes('hoàn thành')?100:0);
+        return `<div class="task-card ${tk.overdue?'overdue':''}">
+          <div class="tc-media">
+            <span class="chip ${taskBadgeClass(tk)} tc-badge">${tk.overdue?'⚠️ Trễ hạn':esc(tk.status)}</span>
+            ${th?`<img src="${esc(th)}" alt="${esc(tk.name)}" loading="lazy" onclick="openLightbox('${esc(th)}','${esc(site+' · '+tk.name)}')">`:`<div style="font-size:30px;opacity:.55;">${tk.status.includes('hoàn thành')?'📷':tk.status.includes('Đang')?'🚧':'🗓️'}</div><div style="font-weight:700;">Chưa gắn ảnh hiện trường</div><div style="font-size:10.5px;opacity:.82;">Thêm link ảnh vào cột <code>Link ảnh</code> trên Sheet</div>`}
+          </div>
+          <div class="tc-body">
+            <h4>${i+1}. ${esc(tk.name)}</h4>
+            <div class="tc-meta"><span>KH: <strong>${esc(tk.plan)}</strong></span><span>TT: <strong>${esc(tk.actual)}</strong></span></div>
+            <div class="progress" style="height:6px;"><span style="width:${pct}%;background:${tk.overdue?'#dc2626':pct>=100?'#16a34a':'#0284c7'}"></span></div>
+            <div class="tc-meta"><span>📅 KH: ${esc(tk.planDate)}</span></div>
+            <div class="tc-meta"><span>🕒 TT: ${esc(tk.actDate)}</span></div>
+            ${tk.note?`<div class="tc-note">${esc(tk.note)}</div>`:''}
+          </div>
+        </div>`;
+      }).join('')}</div>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h3>📝 Nhật ký hiện trường — ${esc(site)} (${diary.length} dòng)</h3></div></div>
+      <div class="table-wrap"><table><thead><tr><th>Ngày</th><th>Công việc</th><th>Chi tiết & Khối lượng</th><th>Kết quả</th><th>Thực hiện / Giám sát</th><th>Ảnh</th></tr></thead>
+        <tbody>${diary.map(d=>{ const th=driveThumbUrl(d.img); return `<tr><td style="white-space:nowrap">${esc(d.date)}</td><td><strong>${esc(d.task)}</strong></td><td>${esc(d.detail)}</td><td><span class="chip chip-done">${esc(d.result||'Tốt')}</span></td><td>${esc(d.worker)} / ${esc(d.supervisor)}</td><td>${th?`<button class="btn" style="padding:3px 7px;font-size:11px;" onclick="openLightbox('${esc(th)}','${esc(d.date+' · '+d.task)}')">Xem ảnh</button>`:'—'}</td></tr>`; }).join('') || `<tr><td colspan="6" style="text-align:center;color:#64748b;padding:20px;">Chưa có nhật ký ghi nhận trong khoảng lọc này.</td></tr>`}</tbody>
+      </table></div>
+    </div>`;
+
+  if (isNursery && document.getElementById('chRegSow')){
+    const sl = state.data.sowingLog; let c=0; const sCum=sl.map(x=>{c+=x.qty;return c;});
+    charts.rs = new Chart(document.getElementById('chRegSow'), {
+      data:{ labels:sl.map(x=>x.date), datasets:[{type:'bar',label:'Hạt/ngày',data:sl.map(x=>x.qty),backgroundColor:'#0284c7',borderRadius:5,yAxisID:'y'},{type:'line',label:'Lũy kế',data:sCum,borderColor:'#15803d',borderWidth:2.5,pointRadius:4,tension:.25,yAxisID:'y1'}] },
+      options:{ responsive:true,maintainAspectRatio:false,animation:false,plugins:{legend:{position:'bottom'}},scales:{x:{grid:{display:false}},y:{beginAtZero:true,grid:{color:'#edf2f4'}},y1:{position:'right',beginAtZero:true,grid:{drawOnChartArea:false}}} }
+    });
+  }
+  if (isAT && document.getElementById('chRegClear')){
+    const cl = state.data.clearingLog; let ch=0; const haCum=cl.map(x=>{ch+=x.ha;return Number(ch.toFixed(2));});
+    charts.rc = new Chart(document.getElementById('chRegClear'), {
+      data:{ labels:cl.map(x=>x.date), datasets:[{type:'bar',label:'Số người làm trong ngày',data:cl.map(x=>x.workers),backgroundColor:'#15803d',borderRadius:5,yAxisID:'y'},{type:'line',label:'Diện tích lũy kế (ha)',data:haCum,borderColor:'#b45309',borderWidth:2.5,pointRadius:4,tension:.25,yAxisID:'y1'}] },
+      options:{ responsive:true,maintainAspectRatio:false,animation:false,plugins:{legend:{position:'bottom'}},scales:{x:{grid:{display:false}},y:{beginAtZero:true,title:{display:true,text:'Số người',font:{size:10.5}},grid:{color:'#edf2f4'}},y1:{position:'right',beginAtZero:true,title:{display:true,text:'ha lũy kế',font:{size:10.5}},grid:{drawOnChartArea:false}}} }
+    });
+  }
+}
+
+function renderGanttView(){
+  const startMs=new Date('2026-10-01').getTime(), endMs=new Date('2027-10-31').getTime(), span=endMs-startMs;
+  const pos = iso => { if(!iso) return null; const ms=new Date(iso).getTime(); return isNaN(ms)?null:Math.max(0,Math.min(100,((ms-startMs)/span)*100)); };
+  const todayPct = pos('2026-12-20'), months=['T10/26','T11/26','T12/26','T1/27','T2/27','T3/27','T4/27','T5/27','T6/27','T7/27','T8/27','T9/27','T10/27'];
+  const all = taskStats();
+  document.getElementById('view-gantt').innerHTML = `
+    <div class="region-hero hero-overview">
+      <div>${heroBrandRow()}<h2>📅 Biểu đồ Gantt 25 Hạng mục (10/2026 – 10/2027)</h2><p>So sánh lịch <strong>Kế hoạch</strong> (thanh xám) vs <strong>Thực tế</strong> (xanh lá: xong · xanh dương: đang làm · đỏ: quá hạn). Vạch đỏ dọc là mốc 20/12/2026.</p></div>
+      <div class="hero-meta"><div class="hero-chip">✅ ${all.done} xong</div><div class="hero-chip">🔵 ${all.wip} đang làm</div><div class="hero-chip">⚠️ ${all.overdue} trễ hạn</div></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h3>Toàn cảnh tiến độ 3 khu vực</h3><p>Rê chuột vào từng thanh để xem chi tiết ngày.</p></div>
+        <div style="display:flex;gap:10px;font-size:11px;font-weight:700;flex-wrap:wrap;"><span><i style="display:inline-block;width:12px;height:7px;background:#cbd5e1;border-radius:3px;"></i> Kế hoạch</span><span><i style="display:inline-block;width:12px;height:9px;background:#16a34a;border-radius:3px;"></i> Hoàn thành</span><span><i style="display:inline-block;width:12px;height:9px;background:#0284c7;border-radius:3px;"></i> Đang làm</span><span><i style="display:inline-block;width:12px;height:9px;background:#dc2626;border-radius:3px;"></i> Trễ hạn</span></div>
+      </div>
+      <div class="gantt-wrap"><div class="gantt">
+        <div class="gantt-header"><div class="lbl">HẠNG MỤC</div>${months.map(m=>`<div>${m}</div>`).join('')}</div>
+        ${['VNL Ân Hảo','Vườn ươm An Toàn','VNL An Toàn'].map(g=>{
+          const items = state.data.tasks.filter(t=>t.site===g), gs = taskStats(g);
+          return `<div class="gantt-group"><span>${esc(g)}</span><span>${gs.done}/${gs.total} hoàn thành</span></div>` + items.map(tk=>{
+            const p1=pos(tk.pStart), p2=pos(tk.pEnd), pw=(p1!==null&&p2!==null)?Math.max(2,p2-p1):0;
+            const a1=pos(tk.aStart), a2=pos(tk.aEnd||(tk.status.includes('Đang')?'2026-12-20':'')), aw=(a1!==null&&a2!==null)?Math.max(2,a2-a1):0;
+            const cls = tk.overdue?'overdue':tk.status.includes('hoàn thành')?'done':'wip';
+            return `<div class="gantt-row" title="${esc(`${tk.name} | KH: ${tk.planDate} | TT: ${tk.actDate} | ${tk.status}`)}"><div class="lbl">${tk.overdue?'⚠️ ':''}${esc(tk.name)}</div><div class="gantt-track"><div class="gantt-today" style="left:${todayPct}%"></div>${pw?`<div class="gantt-bar plan" style="left:${p1}%;width:${pw}%"></div>`:''}${tk.overdue&&pw?`<div class="gantt-bar overdue" style="left:${p1}%;width:${pw}%">TRỄ HẠN</div>`:(aw?`<div class="gantt-bar ${cls}" style="left:${a1}%;width:${aw}%"></div>`:'')}</div></div>`;
+          }).join('');
+        }).join('')}
+      </div></div>
+    </div>`;
+}
+
+function exportDiaryCSV(){
+  const wk = state.selectedWeek;
+  const rows = (state.data.diary||[]).filter(d=>wk==='ALL'||toISOWeek(d.date)?.key===wk);
+  const csv = [['Ngày','Vùng','Công việc','Chi tiết','Kết quả','Người thực hiện','Giám sát','Link ảnh'], ...rows.map(d=>[d.date,d.site,d.task,d.detail,d.result,d.worker,d.supervisor,d.img||''])]
+    .map(a=>a.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(',')).join('\n');
+  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob(['\uFEFF'+csv],{type:'text/csv;charset=utf-8;'})); a.download=`NFGL_NhatKy_TienDo_${wk}.csv`; a.click();
+  showToast('Đã xuất CSV Nhật ký công việc!');
+}
+
+function copyProgressBrief(){
+  const all=taskStats(), ah=taskStats('VNL Ân Hảo'), at=taskStats('VNL An Toàn'), vu=taskStats('Vườn ươm An Toàn');
+  const over=state.data.tasks.filter(t=>t.overdue).map(t=>`${t.name} (${t.site})`).join(', ');
+  const msg = [
+    `🧭 BÁO CÁO TIẾN ĐỘ — ${COMPANY_NAME} (${state.data.snapshotDate})`,
+    `• Toàn dự án: ${all.done}/${all.total} hạng mục hoàn thành (${all.pct}%) | ${all.wip} đang thi công`,
+    `• VNL Ân Hảo: ${ah.done}/${ah.total} xong (đang bấm cành 0,7/1 ha; xong 400m mương)`,
+    `• Vườn ươm An Toàn: ${vu.done}/${vu.total} xong (đã ươm ${sowingSum().toLocaleString('vi-VN')}/11.500 hạt)`,
+    `• VNL An Toàn: ${at.done}/${at.total} xong (xong sớm rào & hồ chứa; đang làm đất)`,
+    over ? `• ⚠️ Cần xử lý gấp (trễ mốc KH): ${over}` : '• ✅ Không có hạng mục trễ hạn'
+  ].join('\n');
+  navigator.clipboard.writeText(msg).then(()=>showToast('Đã copy tóm tắt tiến độ!')).catch(()=>alert(msg));
+}
+
+function switchTab(tab, scrollTop=true){
+  state.activeTab=tab;
+  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active', b.dataset.tab===tab));
+  destroyCharts();
+  document.getElementById('view-overview').classList.toggle('hidden', tab!=='overview');
+  document.getElementById('view-gantt').classList.toggle('hidden', tab!=='gantt');
+  document.getElementById('view-region').classList.toggle('hidden', tab==='overview'||tab==='gantt');
+  if (tab==='overview') renderOverview(); else if (tab==='gantt') renderGanttView(); else renderRegionView(tab);
+  if (scrollTop) window.scrollTo({top:0,behavior:'smooth'});
+}
+document.getElementById('mainTabs').addEventListener('click', e=>{ const b=e.target.closest('.tab'); if(b) switchTab(b.dataset.tab); });
+
+// Live sync — strictly ONLY DANH MỤC CÔNG VIỆC & NHẬT KÝ!
+function parseCSV(text){
+  const rows=[]; let row=[], val='', inQ=false;
+  for(let i=0;i<text.length;i++){
+    const ch=text[i], nx=text[i+1];
+    if(inQ){ if(ch==='"'&&nx==='"'){val+='"';i++;} else if(ch==='"')inQ=false; else val+=ch; }
+    else { if(ch==='"')inQ=true; else if(ch===','){row.push(val.trim());val='';} else if(ch==='\n'||ch==='\r'){ if(ch==='\r'&&nx==='\n')i++; row.push(val.trim()); if(row.some(c=>c!==''))rows.push(row); row=[]; val=''; } else val+=ch; }
+  }
+  if(val||row.length){ row.push(val.trim()); if(row.some(c=>c!==''))rows.push(row); }
+  return rows;
+}
+function cleanQty(s){ const n=parseFloat(String(s??'').trim().replace(/\s+/g,'').replace(',','.')); return isNaN(n)?0:n; }
+function cleanNum(s){
+  let str=String(s??'').replace(/[^\d.,\-]/g,'').trim(); if(!str) return 0;
+  const c=(str.match(/,/g)||[]).length, d=(str.match(/\./g)||[]).length;
+  if(c>1&&d===0) str=str.replace(/,/g,''); else if(d>1&&c===0) str=str.replace(/\./g,'');
+  else if(c===1&&d===0) str=str.split(',')[1].length===3?str.replace(/,/g,''):str.replace(',','.');
+  else if(d===1&&c===0){ if(str.split('.')[1].length===3) str=str.replace(/\./g,''); }
+  else if(c>=1&&d>=1) str=str.lastIndexOf(',')>str.lastIndexOf('.')?str.replace(/\./g,'').replace(',','.'):str.replace(/,/g,'');
+  const n=parseFloat(str); return isNaN(n)?0:n;
+}
+function normSite(s){ const t=String(s||'').toLowerCase(); if(t.includes('ân hảo')||t.includes('an hao')) return 'VNL Ân Hảo'; if(t.includes('vườn ươm')||t.includes('vuon uom')) return 'Vườn ươm An Toàn'; if(t.includes('an toàn')||t.includes('an toan')) return 'VNL An Toàn'; if(t.includes('hcm')||t.includes('tiệm trà')) return 'Tiệm trà HCM'; return 'Khác'; }
+function toISOFromDMY(s){ const p=parseDateParts(s); return p?`${p.y}-${String(p.m).padStart(2,'0')}-${String(p.d).padStart(2,'0')}`:''; }
+
+async function fetchTab(tabName, apiPayload=null){
+  if (apiPayload && Array.isArray(apiPayload[tabName])) return apiPayload[tabName];
+  const url = `https://docs.google.com/spreadsheets/d/${state.sheetId}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent(tabName)}&_=${Date.now()}`;
+  const res = await fetch(url, { mode:'cors', cache:'no-store' });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const txt = await res.text();
+  if (txt.trim().startsWith('<!DOCTYPE') || txt.includes('accounts.google.com')) throw new Error('Sheet chưa bật chia sẻ công khai');
+  return parseCSV(txt);
+}
+
+async function syncFromGoogleSheets(manual=false){
+  document.getElementById('syncDot').className='status-dot loading';
+  if (manual) document.getElementById('syncText').textContent='Đang đồng bộ...';
+  try {
+    let apiPayload=null;
+    if (state.apiUrl){ const r=await fetch(state.apiUrl+(state.apiUrl.includes('?')?'&':'?')+'_='+Date.now()); if(!r.ok) throw new Error('Apps Script HTTP '+r.status); apiPayload=await r.json(); }
+    const [dmRows, nkRows] = await Promise.all([fetchTab('DANH MỤC CÔNG VIỆC', apiPayload), fetchTab('NHẬT KÝ', apiPayload)]);
+    const liveTabs=[];
+
+    // Parse DANH MỤC CÔNG VIỆC
+    let cur='', parsedTasks=[], imgIdx=-1;
+    for(let i=0;i<dmRows.length;i++){
+      const r=dmRows[i], j=r.join(' ');
+      if(/VÙNG TRỒNG ÂN HẢO/i.test(j)){ cur='VNL Ân Hảo'; continue; }
+      if(/VÙNG TRỒNG AN TOÀN/i.test(j)){ cur='VNL An Toàn'; continue; }
+      if(/nội dung công việc/i.test(j)){ imgIdx=r.findIndex(c=>/ảnh|image|photo|link/i.test(c)); continue; }
+      const stt=parseInt(r[0],10); if(!stt||!r[1]||!cur) continue;
+      let site = /vào bầu|tách hạt|ngâm|ươm hạt|mái che|ghép mắt/i.test(r[1]) ? 'Vườn ươm An Toàn' : cur;
+      const status = r[4]||'Chưa bắt đầu';
+      const pS=toISOFromDMY(r[5]), pE=toISOFromDMY(r[6]);
+      const overdue = !status.includes('hoàn thành') && !status.includes('Đang') && pS && new Date(pS) < new Date();
+      parsedTasks.push({
+        site, name:r[1], plan:r[2]||'—', actual:r[3]||'0',
+        pct:status.includes('hoàn thành')?100:(cleanNum(r[2])>0?Math.min(100,Math.round(cleanNum(r[3])/cleanNum(r[2])*100)):(status.includes('Đang')?50:0)),
+        status, pStart:pS, pEnd:pE, aStart:toISOFromDMY(r[7]), aEnd:toISOFromDMY(r[8]),
+        planDate:`${r[5]||''}${r[6]?' – '+r[6]:''}`||'—', actDate:`${r[7]||''}${r[8]?' – '+r[8]:''}`||'—',
+        note:r[9]||'', overdue, img:imgIdx>=0?(r[imgIdx]||''):''
+      });
+    }
+    if (parsedTasks.length>=5){ state.data.tasks=parsedTasks; liveTabs.push('Danh mục CV'); }
+
+    // Parse NHẬT KÝ
+    const hNK = nkRows.findIndex(r=>r.some(c=>/vùng trồng/i.test(c)));
+    if (hNK>=0){
+      const imgCol = nkRows[hNK].findIndex(c=>/ảnh|image|photo|link/i.test(c));
+      const newDiary=[], newSow=[], newClear=[];
+      for(let i=hNK+1;i<nkRows.length;i++){
+        const r=nkRows[i], dN=parseInt(r[0],10), mN=parseInt(r[1],10), yN=parseInt(r[2],10);
+        if(!dN||!mN||!yN) continue;
+        const dd=String(dN).padStart(2,'0'), mm=String(mN).padStart(2,'0');
+        newDiary.push({date:`${dd}/${mm}/${yN}`,site:normSite(r[3]),task:r[4]||'',detail:r[5]||'',result:r[6]||'',days:r[7]||'',worker:r[8]||'',supervisor:r[9]||'',img:imgCol>=0?(r[imgCol]||''):''});
+        if(/ươm hạt/i.test(r[4]||'')){ const q=cleanNum(r[5]); if(q>0) newSow.push({date:`${dd}/${mm}`,qty:q}); }
+        if(/phát thực bì/i.test(r[4]||'')){ const ha=cleanQty(r[5]), w=cleanQty(r[7]); if(ha>0) newClear.push({date:`${dd}/${mm}`,ha,workers:w||1}); }
+      }
+      if (newDiary.length){ state.data.diary=newDiary; liveTabs.push('Nhật ký'); }
+      if (newSow.length) state.data.sowingLog=newSow;
+      if (newClear.length) state.data.clearingLog=newClear;
+    }
+    if (!liveTabs.length) throw new Error('Không đọc được tab hợp lệ');
+    state.isLive=true; state.liveTabs=liveTabs;
+    const now=new Date(); state.lastSync=now.toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit'})+' '+now.toLocaleDateString('vi-VN');
+    updateHeader(); switchTab(state.activeTab,false);
+    showToast(`Đồng bộ live thành công (${liveTabs.join(', ')})!`);
+  } catch(err){
+    state.isLive=false; updateHeader();
+    if (manual) showToast(`Chưa đọc được Google Sheets (${err.message}). Đang giữ Snapshot 20/12.`);
+  }
+}
+
+function openSettings(){ document.getElementById('cfgSheetId').value=state.sheetId; document.getElementById('cfgApiUrl').value=state.apiUrl; document.getElementById('cfgAutoSync').checked=state.autoSync; document.getElementById('settingsModal').classList.add('open'); }
+function closeSettings(){ document.getElementById('settingsModal').classList.remove('open'); }
+function saveSettings(){
+  const id=extractSheetId(document.getElementById('cfgSheetId').value); if(!id) return showToast('Vui lòng nhập Link/ID Sheet hợp lệ');
+  state.sheetId=id; state.apiUrl=document.getElementById('cfgApiUrl').value.trim(); state.autoSync=document.getElementById('cfgAutoSync').checked;
+  localStorage.setItem('nfgl_prog_sheet_id',id); localStorage.setItem('nfgl_prog_api_url',state.apiUrl); localStorage.setItem('nfgl_prog_autosync',String(state.autoSync));
+  setupAutoSync(); closeSettings(); syncFromGoogleSheets(true);
+}
+function copyShareLink(){ const id=extractSheetId(document.getElementById('cfgSheetId').value)||state.sheetId; const link=`${location.origin}${location.pathname}?sheet=${encodeURIComponent(id)}`; navigator.clipboard.writeText(link).then(()=>showToast('Đã copy link kèm Sheet ID!')).catch(()=>alert(link)); }
+function resetSnapshot(){ state.data=structuredClone(EMBEDDED_SNAPSHOT); state.isLive=false; state.lastSync=null; state.liveTabs=[]; updateHeader(); switchTab(state.activeTab,false); closeSettings(); showToast('Đã khôi phục Snapshot 20/12'); }
+function setupAutoSync(){ clearInterval(autoTimer); if(state.autoSync) autoTimer=setInterval(()=>syncFromGoogleSheets(false),5*60*1000); }
+
+updateHeader(); renderOverview(); setupAutoSync();
+if (location.protocol==='http:'||location.protocol==='https:') setTimeout(()=>syncFromGoogleSheets(false),500);
+</script>
+</body>
+</html>
